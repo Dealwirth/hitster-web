@@ -111,10 +111,12 @@ await step('playlist loading is cached in the browser', async () => {
   await page.unroute('**/api/playlist**');
 });
 
+let db;
 await step('database has guaranteed coverage and full metadata', async () => {
-  const db = JSON.parse(fs.readFileSync('data/hitster-database.json', 'utf8'));
+  db = JSON.parse(fs.readFileSync('data/hitster-database.json', 'utf8'));
   assert.equal(db.schema, 'hitster-web-database/v1');
-  assert.equal(db.totalSongs, 4860);
+  assert.ok(db.totalSongs >= 9000, `only ${db.totalSongs} songs`);
+  assert.ok(db.versions.classics, 'missing classics version');
   for (const [id, version] of Object.entries(db.versions)) { assert.ok(version.guaranteedMinPerYear >= 10, `${id}: ${version.guaranteedMinPerYear}`); assert.ok(version.count >= 500, `${id}: ${version.count}`); }
   assert.ok(db.songs.every((song) => Array.isArray(song.genres) && song.decade && typeof song.fame === 'number'));
 });
@@ -124,7 +126,7 @@ await step('database download route serves the complete JSON', async () => {
   assert.equal(res.status, 200);
   assert.match(res.headers.get('content-disposition') || '', /hitster-database\.json/);
   const data = await res.json();
-  assert.equal(data.totalSongs, 4860);
+  assert.equal(data.totalSongs, db.totalSongs);
   assert.equal(data.versions.party.guaranteedMinPerYear, 10);
 });
 
@@ -209,7 +211,7 @@ await step('online bingo: voting, 5x5 color cards, sync audio, answer, marking a
   await host.waitForSelector('#onlineSetup:not([hidden])');
   await player.waitForSelector('#onlineSetup:not([hidden])');
   assert.equal(await host.locator('#onlineRounds').count(), 0);
-  assert.equal(await host.locator('[data-vote-version]').count(), 12);
+  assert.equal(await host.locator('[data-vote-version]').count(), Object.keys(db.versions).filter((id) => id !== 'all').length);
   assert.equal(await host.locator('[data-vote-familiarity]').count(), 3);
   assert.equal(await host.locator('[data-vote-difficulty]').count(), 2);
   await host.locator('[data-vote-version="party"]').click();

@@ -757,6 +757,20 @@ function submitAnswer(value) {
   else send('answer', { value: clean });
   render(); $('#onlineGameStatus').textContent = 'Tipp gespeichert. Warte auf die Auflösung …';
 }
+/** Invite QR without a server: rendered locally by the vendored encoder. */
+function localQr(text) {
+  const encoder = globalThis.qrcode;
+  if (!encoder) return null;
+  try {
+    const code = encoder(0, 'M');
+    code.addData(text);
+    code.make();
+    return code.createDataURL(4, 8);
+  } catch {
+    return null;
+  }
+}
+
 function showRoom() {
   $('#onlineLobby').hidden = true; $('#onlineRoom').hidden = false;
   $('#onlineRoomBadge').hidden = false; $('#onlineRoomCode').textContent = online.code; $('#onlineRoomCodeBig').textContent = online.code;
@@ -765,8 +779,8 @@ function showRoom() {
   $('#onlineInvite').value = invite;
   const qr = $('#onlineQr');
   const apiBase = api()?.API_BASE || (api()?.STATIC ? '' : location.origin);
-  qr.onerror = () => { if (!qr.dataset.fallback) { qr.dataset.fallback = '1'; qr.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(invite)}`; } };
-  qr.src = apiBase ? `${apiBase}/api/qr?text=${encodeURIComponent(invite)}` : `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(invite)}`;
+  qr.onerror = () => { localQr(invite) || (qr.dataset.fallback = '1'); };
+  qr.src = apiBase ? `${apiBase}/api/qr?text=${encodeURIComponent(invite)}` : (localQr(invite) || '');
   qr.hidden = true; qr.dataset.fallback = '';
   $('#onlineHostControls').hidden = online.role !== 'host';
   render();

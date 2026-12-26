@@ -7,7 +7,7 @@ const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
 const CLIP_SECONDS = 30;
-const VERSION = '4.12.0';
+const VERSION = '4.14.0';
 const STATIC = document.documentElement.dataset.static === 'true' || location.hostname.endsWith('github.io');
 const API_BASE = (document.querySelector('meta[name="hitster-api"]')?.content || '').replace(/\/$/, '');
 const API = (path) => `${API_BASE}${path}`;
@@ -20,18 +20,19 @@ const ANALYTICS_KEY = 'hitster-web-analytics-v1';
 
 const VERSIONS = {
   all: { label: 'Alle Hits', short: 'Alles', desc: 'Der komplette Katalog', color: '#ff2d95', icon: '∞' },
-  guilty: { label: 'Guilty Pleasures', short: 'Guilty', desc: 'Schlager, Pop, Film & Soul', color: '#ff5a3c', icon: '💅', genres: ['pop', 'schlager', 'film', 'rnb', 'latin'] },
-  party: { label: 'Party & Dance', short: 'Party', desc: 'Dance, Hip-Hop, Funk, Latin', color: '#29e6ff', icon: '🪩', genres: ['electronic', 'pop', 'funk', 'hiphop', 'latin'] },
-  rock: { label: 'Rock & Metal', short: 'Rock', desc: 'Gitarren, Punk und Metal', color: '#ff5a3c', icon: '🎸', genres: ['rock', 'metal', 'punk', 'indie'] },
-  deutsch: { label: 'Deutsch', short: 'Deutsch', desc: 'Deutschpop, Rap, Schlager, NDW', color: '#c6ff3d', icon: '🇩🇪', genres: ['deutschpop', 'deutschrap', 'schlager', 'ndw'] },
-  onehit: { label: 'One-Hit-Wonder', short: 'One-Hit', desc: 'Ein Hit, nie vergessen', color: '#ffd23f', icon: '💥', tags: ['onehit'] },
-  oldies: { label: 'Oldies', short: 'Oldies', desc: '50er, 60er und 70er', color: '#e8e2d0', icon: '📻', decades: ['1950s', '1960s', '1970s'] },
-  nineties: { label: '90s Party', short: '90s', desc: 'Der Sound der 1990er', color: '#c084fc', icon: '💿', decades: ['1990s'] },
-  love: { label: 'Love & Heartbreak', short: 'Love', desc: 'Soul, Pop, Folk, Schlager', color: '#ff2d95', icon: '💔', genres: ['rnb', 'pop', 'folk', 'schlager'] },
-  movie: { label: 'Film & Musical', short: 'Film', desc: 'Kino, Musical und Klassik', color: '#ffd23f', icon: '🎬', tags: ['movie'] },
-  summer: { label: 'Summer Hits', short: 'Summer', desc: 'Latin, Reggae, Dance, Pop', color: '#ff9f1c', icon: '🌴', genres: ['latin', 'reggae', 'electronic', 'pop'] },
-  charts: { label: 'Charts & Neu', short: 'Charts', desc: '2010er und 2020er', color: '#29e6ff', icon: '📈', decades: ['2010s', '2020s'] },
-  bangers: { label: 'Bangers', short: 'Bangers', desc: 'Laut, schnell, Party', color: '#ff3b5c', icon: '🔥', genres: ['metal', 'rock', 'electronic', 'hiphop'] },
+  classics: { label: 'Alltime Classics', short: 'Classics', desc: 'Die größten Songs, die jeder kennt', color: '#ffd23f', icon: '🏆', tags: ['classics'] , pad: { genres: ['pop', 'rock'] } },
+  guilty: { label: 'Guilty Pleasures', short: 'Guilty', desc: 'Schlager, Pop, Film & Soul', color: '#ff5a3c', icon: '💅', genres: ['pop', 'schlager', 'film', 'rnb', 'latin'] , pad: { genres: ['rnb', 'funk'] } },
+  party: { label: 'Party & Dance', short: 'Party', desc: 'Dance, Hip-Hop, Funk, Latin', color: '#29e6ff', icon: '🪩', genres: ['electronic', 'pop', 'funk', 'hiphop', 'latin'] , pad: { genres: ['rnb', 'rock'] } },
+  rock: { label: 'Rock & Metal', short: 'Rock', desc: 'Gitarren, Punk und Metal', color: '#ff5a3c', icon: '🎸', genres: ['rock', 'metal', 'punk', 'indie'] , pad: { genres: ['metal', 'punk', 'indie'] } },
+  deutsch: { label: 'Deutsch', short: 'Deutsch', desc: 'Deutschpop, Rap, Schlager, NDW', color: '#c6ff3d', icon: '🇩🇪', genres: ['deutschpop', 'deutschrap', 'schlager', 'ndw'], tags: ['german'] , pad: { genres: ['deutschpop', 'schlager'], decades: ['1970s', '1980s'] } },
+  onehit: { label: 'One-Hit-Wonder', short: 'One-Hit', desc: 'Ein Hit, nie vergessen', color: '#ffd23f', icon: '💥', tags: ['onehit'] , pad: { genres: ['pop', 'rock'] } },
+  oldies: { label: 'Oldies', short: 'Oldies', desc: '50er, 60er und 70er', color: '#e8e2d0', icon: '📻', decades: ['1950s', '1960s', '1970s'] , pad: { genres: ['rock', 'pop'] } },
+  nineties: { label: '90s Party', short: '90s', desc: 'Der Sound der 1990er', color: '#c084fc', icon: '💿', decades: ['1990s'] , pad: { genres: ['pop', 'electronic'] } },
+  love: { label: 'Love & Heartbreak', short: 'Love', desc: 'Soul, Pop, Folk, Schlager', color: '#ff2d95', icon: '💔', genres: ['rnb', 'pop', 'folk', 'schlager'] , pad: { genres: ['funk', 'indie', 'jazz'] } },
+  movie: { label: 'Film & Musical', short: 'Film', desc: 'Kino, Musical und Klassik', color: '#ffd23f', icon: '🎬', tags: ['movie'] , pad: { genres: ['klassik', 'pop'] } },
+  summer: { label: 'Summer Hits', short: 'Summer', desc: 'Latin, Reggae, Dance, Pop', color: '#ff9f1c', icon: '🌴', genres: ['latin', 'reggae', 'electronic', 'pop'] , pad: { genres: ['funk', 'pop'] } },
+  charts: { label: 'Charts & Neu', short: 'Charts', desc: '2010er und 2020er', color: '#29e6ff', icon: '📈', decades: ['2010s', '2020s'] , pad: { genres: ['pop', 'hiphop'] } },
+  bangers: { label: 'Bangers', short: 'Bangers', desc: 'Laut, schnell, Party', color: '#ff3b5c', icon: '🔥', genres: ['metal', 'rock', 'electronic', 'hiphop'] , pad: { genres: ['punk', 'funk'] } },
 };
 
 // German-language / German-act pool. Used only to widen the Deutsch version
@@ -283,10 +284,18 @@ const versionPools = new Map();
 function baseVersionMatches(song, versionId) {
   const version = VERSIONS[versionId];
   if (!version || versionId === 'all') return true;
-  if (version.genres?.length && !songGenres(song).some((genre) => version.genres.includes(genre))) return false;
-  if (version.decades?.length && !version.decades.includes(decadeKey(song.year))) return false;
-  if (version.tags?.length && !version.tags.some((tag) => song.tags?.includes(tag))) return false;
-  return true;
+  const criteria = Boolean(version.genres?.length || version.decades?.length || version.tags?.length);
+  if (!criteria) return true;
+  const genreHit = Boolean(version.genres?.length) && songGenres(song).some((genre) => version.genres.includes(genre));
+  const decadeHit = Boolean(version.decades?.length) && version.decades.includes(decadeKey(song.year));
+  const tagHit = Boolean(version.tags?.length) && version.tags.some((tag) => song.tags?.includes(tag));
+  return genreHit || decadeHit || tagHit;
+}
+
+function padMatch(song, pad) {
+  const genreHit = Boolean(pad.genres?.length) && songGenres(song).some((genre) => pad.genres.includes(genre));
+  const decadeHit = Boolean(pad.decades?.length) && pad.decades.includes(decadeKey(song.year));
+  return genreHit || decadeHit;
 }
 
 function refreshVersionPools() {
@@ -303,6 +312,8 @@ function refreshVersionPools() {
   }
   const germanBase = new Set(songs.filter((song) => ['deutschpop', 'deutschrap', 'schlager', 'ndw'].some((genre) => songGenres(song).includes(genre))).map((song) => normText(song.artist)));
   for (const name of GERMAN_ARTISTS) germanBase.add(name);
+  const fame = new Map(songs.map((song) => [song.id, fameScore(song)]));
+  const byFame = [...songs].sort((a, b) => fame.get(b.id) - fame.get(a.id));
   for (const id of Object.keys(VERSIONS)) {
     if (id === 'all') { versionPools.set(id, new Set(songs.map((song) => song.id))); continue; }
     const base = songs.filter((song) => baseVersionMatches(song, id));
@@ -315,15 +326,17 @@ function refreshVersionPools() {
       }
     };
     if (id === 'deutsch') {
-      add(songs.filter((song) => germanBase.has(normText(song.artist))).sort((a, b) => fameScore(b) - fameScore(a)));
+      add(byFame.filter((song) => germanBase.has(normText(song.artist))));
     }
     if (id === 'movie') {
-      add(songs.filter((song) => /soundtrack|original motion|motion picture|musical|disney|score/i.test(song.album || '')).sort((a, b) => fameScore(b) - fameScore(a)));
+      add(byFame.filter((song) => /soundtrack|original motion|motion picture|musical|disney|score/i.test(song.album || '')));
     }
     if (id === 'onehit') {
-      add(songs.filter((song) => known(song) && artistCounts.get(normText(song.artist)) === 1).sort((a, b) => fameScore(b) - fameScore(a)));
+      add(byFame.filter((song) => known(song) && artistCounts.get(normText(song.artist)) === 1));
     }
-    add(songs.filter((song) => known(song) && !chosen.has(song.id)).sort((a, b) => fameScore(b) - fameScore(a)));
+    const pad = VERSIONS[id].pad;
+    if (pad) add(byFame.filter((song) => padMatch(song, pad)));
+    add(byFame.filter((song) => known(song) && !chosen.has(song.id)));
     versionPools.set(id, new Set(chosen.keys()));
   }
 }
@@ -895,7 +908,7 @@ function readUrl() {
     state.blindYear = true;
   }
   const card = p.get('card');
-  if (card && /^s\d{4}$/.test(card)) state.initialCard = card;
+  if (card && /^s\d{4,5}$/.test(card)) state.initialCard = card;
   const hitster = p.get('hitster');
   if (hitster && /^[a-z]{2}\/(?:[a-z][a-z0-9]{3,}\/)?\d{1,5}$/i.test(hitster)) {
     const [region, skuOrCard, maybeCard] = hitster.toLowerCase().split('/');
@@ -1277,16 +1290,16 @@ function parseScan(text) {
     const spotify = u.pathname.match(/\/track\/([A-Za-z0-9]{22})/);
     if (spotify && /(^|\.)spotify\.com$/i.test(u.hostname)) return { spotifyId: spotify[1] };
     const card = u.searchParams.get('card');
-    if (card && /^s?\d{4}$/.test(card)) return { card: card.startsWith('s') ? card : `s${card}` };
+    if (card && /^s?\d{4,5}$/.test(card)) return { card: card.startsWith('s') ? card : `s${card}` };
     const year = Number(u.searchParams.get('year'));
     if (year >= 1950 && year <= 2030) return { year };
-    const m = u.pathname.match(/\b(s\d{4})\b/);
+    const m = u.pathname.match(/\b(s\d{4,5})\b/);
     if (m) return { card: m[1] };
   } catch { /* not a URL */ }
 
   const spotify = t.match(/\/track\/([A-Za-z0-9]{22})/);
   if (spotify) return { spotifyId: spotify[1] };
-  const card = t.match(/\b(s\d{4})\b/);
+  const card = t.match(/\b(s\d{4,5})\b/);
   if (card) return { card: card[1] };
   const y = t.match(/\b(19[5-9]\d|20[0-2]\d)\b/);
   if (y) {
@@ -1948,6 +1961,73 @@ async function resolveItunesPreview(song) {
   }
 }
 
+const PREVIEW_CACHE_KEY = 'hitster.preview.v1';
+
+function readPreviewCache() {
+  try { return JSON.parse(localStorage.getItem(PREVIEW_CACHE_KEY) || '{}'); } catch { return {}; }
+}
+
+function writePreviewCache(cache) {
+  try { localStorage.setItem(PREVIEW_CACHE_KEY, JSON.stringify(cache)); } catch { /* quota */ }
+}
+
+/**
+ * Deezer search via JSONP: the API sends no CORS headers, but the returned
+ * `preview` is a freshly signed URL that plays straight from the CDN. Used only
+ * by the static build, whose browsers have no `/api/audio` proxy.
+ */
+function deezerSearchJsonp(query) {
+  return new Promise((resolve) => {
+    const callback = `dzcb${Math.random().toString(36).slice(2)}`;
+    const script = document.createElement('script');
+    let settled = false;
+    const finish = (value) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      try { delete window[callback]; } catch { window[callback] = undefined; }
+      script.remove();
+      resolve(value);
+    };
+    const timer = setTimeout(() => finish(null), 7000);
+    window[callback] = (data) => finish(data);
+    script.onerror = () => finish(null);
+    script.src = `https://api.deezer.com/search?q=${encodeURIComponent(query)}&limit=15&output=jsonp&callback=${callback}`;
+    document.head.append(script);
+  });
+}
+
+async function resolveDeezerPreview(song) {
+  if (!STATIC || API_BASE) return null;
+  const cache = readPreviewCache();
+  const hit = cache[song.id];
+  if (hit && hit.url && hit.expires > Date.now()) return hit.url;
+  const data = await deezerSearchJsonp(`${song.title} ${song.artist}`);
+  const wantedTitle = normText(song.title);
+  const wantedArtist = normText(song.artist);
+  const candidates = (data?.data || []).filter((item) => item.preview);
+  const scored = candidates.map((item) => {
+    const title = normText(item.title || '');
+    const artist = normText(item.artist?.name || '');
+    const titleScore = title === wantedTitle ? 3 : (title.includes(wantedTitle) || wantedTitle.includes(title) ? 1 : 0);
+    const artistScore = artist === wantedArtist ? 3 : (artist.includes(wantedArtist) || wantedArtist.includes(artist) ? 1 : 0);
+    return { item, score: titleScore * 2 + artistScore };
+  }).sort((a, b) => b.score - a.score);
+  const best = scored[0];
+  if (!best || best.score < 3) return null;
+  cache[song.id] = { url: best.item.preview, expires: Date.now() + 90 * 60 * 1000 };
+  writePreviewCache(cache);
+  return best.item.preview;
+}
+
+/** Preview URL for the current card: baked URL, iTunes, then Deezer (static only). */
+async function resolvePreview(song) {
+  if (song.previewUrl) return song.previewUrl;
+  const itunes = await resolveItunesPreview(song);
+  if (itunes) return itunes;
+  return resolveDeezerPreview(song);
+}
+
 async function playClip({ restart = false } = {}) {
   if (!state.current) return;
   if (state.playing) {
@@ -1960,7 +2040,7 @@ async function playClip({ restart = false } = {}) {
   }
   if (!el.audio.getAttribute('src')) {
     el.frontSub.textContent = 'Clip wird geladen …';
-    const url = await resolveItunesPreview(state.current);
+    const url = await resolvePreview(state.current);
     if (!url) {
       el.frontSub.textContent = 'Kein Clip gefunden. Nächste Karte?';
       showToast('Kein Clip für diesen Song gefunden.');

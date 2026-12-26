@@ -51,8 +51,8 @@ await step('official card database covers all 51.208 cards', async () => {
 
 await step('catalog is complete and contains the new bangers', async () => {
   const health = await (await fetch(`${base}/api/health`)).json();
-  assert.equal(health.songs, 4860);
   const catalog = JSON.parse(fs.readFileSync('data/catalog.json', 'utf8'));
+  assert.equal(health.songs, catalog.songs.length);
   assert.ok(catalog.songs.every((song) => song.year >= 1950 && song.year <= 2030));
   assert.ok(catalog.songs.every((song) => song.genre && song.title && song.artist));
   assert.ok(catalog.songs.some((song) => song.title === 'The Boys Are Back in Town'));
@@ -60,7 +60,8 @@ await step('catalog is complete and contains the new bangers', async () => {
 });
 
 await step('genre filter is visible, counted and URL-synced', async () => {
-  assert.equal(await page.locator('#genreChips .chip').count(), 21);
+  const genreData = await (await fetch(`${base}/api/genres`)).json();
+  assert.equal(await page.locator('#genreChips .chip').count(), genreData.genres.length + 1);
   await page.locator('#genreChips [data-genre="rock"]').click();
   await page.waitForTimeout(250);
   assert.match(page.url(), /genre=rock/);
@@ -77,7 +78,8 @@ await step('version presets combine genres and are URL-synced', async () => {
   await page.locator('.mode-btn[data-mode="versions"]').click();
   await page.waitForTimeout(300);
   assert.equal(await page.locator('#versionPanel').isVisible(), true);
-  assert.equal(await page.locator('#versionChips .version-card').count(), 13);
+  const database = await (await fetch(`${base}/api/database`)).json();
+  assert.equal(await page.locator('#versionChips .version-card').count(), Object.keys(database.versions).length);
   await page.locator('#versionChips [data-version="guilty"]').click();
   await page.waitForTimeout(450);
   const result = await page.evaluate(() => ({

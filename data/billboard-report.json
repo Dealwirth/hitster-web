@@ -1,0 +1,7292 @@
+{
+  "generatedAt": "2026-12-26T21:23:24.432Z",
+  "maxPeak": 25,
+  "candidates": 10109,
+  "resolved": 403,
+  "failed": 368,
+  "byGenre": {
+    "rnb": 34,
+    "rock": 52,
+    "pop": 227,
+    "film": 1,
+    "country": 16,
+    "jazz": 6,
+    "folk": 6,
+    "hiphop": 32,
+    "funk": 8,
+    "metal": 3,
+    "klassik": 2,
+    "punk": 2,
+    "schlager": 1,
+    "reggae": 3,
+    "indie": 6,
+    "electronic": 2,
+    "latin": 2
+  },
+  "byDecade": {
+    "1950s": 30,
+    "1960s": 119,
+    "1970s": 76,
+    "1980s": 56,
+    "1990s": 59,
+    "2000s": 38,
+    "2010s": 9,
+    "2020s": 16
+  },
+  "added": [
+    {
+      "title": "Rock-in Robin",
+      "artist": "Bobby Day",
+      "year": 1958,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 21,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "Sweet Little Thing",
+      "popularity": null,
+      "matchTitle": "Rock-in Robin",
+      "matchArtist": "Bobby Day"
+    },
+    {
+      "title": "Hard Headed Woman",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1958,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 8,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "Elvis 30 #1 Hits",
+      "popularity": 429537,
+      "matchTitle": "Hard Headed Woman (From the Hal Wallis Production \"King Creole\", a Paramount Picture)",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Rebel-'rouser",
+      "artist": "Duane Eddy His Twangy Guitar And The Rebels",
+      "year": 1958,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 8,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "The Birth of a Guitar Legend",
+      "popularity": 1456,
+      "matchTitle": "Rebel-'Rouser (Undubbed)",
+      "matchArtist": "Duane Eddy"
+    },
+    {
+      "title": "Tea For Two Cha Cha",
+      "artist": "The Tommy Dorsey Orchestra",
+      "year": 1958,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 20,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "A Sweetheart",
+      "popularity": 22468,
+      "matchTitle": "Tea for Two Cha Cha",
+      "matchArtist": "Tommy Dorsey"
+    },
+    {
+      "title": "Forget Me Not",
+      "artist": "Kalin Twins",
+      "year": 1958,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 15,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "A Matter of Time",
+      "popularity": 516730,
+      "matchTitle": "Forget-Me-Not",
+      "matchArtist": "Laufey"
+    },
+    {
+      "title": "The Diary",
+      "artist": "Neil Sedaka",
+      "year": 1958,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 15,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "Shallow Bay: The Best Of Breaking Benjamin Deluxe Edition (Explicit)",
+      "popularity": 751782,
+      "matchTitle": "The Diary Of Jane",
+      "matchArtist": "Breaking Benjamin"
+    },
+    {
+      "title": "Cannonball",
+      "artist": "Duane Eddy His Twangy Guitar And The Rebels",
+      "year": 1958,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 12,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "Last Splash",
+      "popularity": 743697,
+      "matchTitle": "Cannonball",
+      "matchArtist": "The Breeders"
+    },
+    {
+      "title": "Poor Boy",
+      "artist": "The Royaltones",
+      "year": 1958,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 17,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "Crisis? What Crisis? (Remastered 2025)",
+      "popularity": 387148,
+      "matchTitle": "Poor Boy (Remastered 2025)",
+      "matchArtist": "Supertramp"
+    },
+    {
+      "title": "The Secret",
+      "artist": "Gordon MacRae",
+      "year": 1958,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 13,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "The Secret",
+      "popularity": 491332,
+      "matchTitle": "The Secret",
+      "matchArtist": "Jérémy Hababou"
+    },
+    {
+      "title": "Hideaway",
+      "artist": "The Four Esquires",
+      "year": 1958,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 17,
+      "chartYear": 1958,
+      "deezerGenre": null,
+      "album": "Hideaway",
+      "popularity": 801745,
+      "matchTitle": "Hideaway",
+      "matchArtist": "Kiesza"
+    },
+    {
+      "title": "(Now and Then There's) A Fool Such As I",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1959,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 15,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Elvis 30 #1 Hits",
+      "popularity": 409745,
+      "matchTitle": "(Now and Then There's) A Fool Such as I",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Sea Of Love",
+      "artist": "Phil Phillips With The Twilights",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 18,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Sea Of Love: The Collection",
+      "popularity": 145309,
+      "matchTitle": "Sea Of Love",
+      "matchArtist": "Phil Phillips & The Twilights"
+    },
+    {
+      "title": "Personality",
+      "artist": "Lloyd Price and His Orchestra",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 19,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "20th Century Masters: The Millennium Collection: Best Of Lloyd Price",
+      "popularity": 247662,
+      "matchTitle": "Personality",
+      "matchArtist": "Lloyd Price"
+    },
+    {
+      "title": "I Need Your Love Tonight",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1959,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 13,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Platinum - A Life In Music",
+      "popularity": 92809,
+      "matchTitle": "I Need Your Love Tonight (Alternate Take 7)",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Kookie, Kookie (Lend Me Your Comb)",
+      "artist": "Edward Byrnes & Connie Stevens",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 13,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "The Very Best Of Connie Stevens",
+      "popularity": 7887,
+      "matchTitle": "Kookie, Kookie (Lend Me Your Comb)",
+      "matchArtist": "Connie Stevens"
+    },
+    {
+      "title": "In The Mood",
+      "artist": "Ernie Fields & Orch.",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 19,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "The Essential Glenn Miller",
+      "popularity": 640706,
+      "matchTitle": "In The Mood",
+      "matchArtist": "Glenn Miller"
+    },
+    {
+      "title": "Tragedy",
+      "artist": "Thomas Wayne With the Delons",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 19,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Tragedy",
+      "popularity": 22218,
+      "matchTitle": "Tragedy",
+      "matchArtist": "Thomas Wayne @ the DeLons"
+    },
+    {
+      "title": "Lonely Street",
+      "artist": "Andy Williams",
+      "year": 1959,
+      "genre": "film",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 16,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "ODDINARY",
+      "popularity": 514787,
+      "matchTitle": "Lonely St.",
+      "matchArtist": "Stray Kids"
+    },
+    {
+      "title": "Primrose Lane",
+      "artist": "Jerry Wallace With The Jewels",
+      "year": 1959,
+      "genre": "country",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 21,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Primrose Lane",
+      "popularity": 26759,
+      "matchTitle": "Primrose Lane",
+      "matchArtist": "Jerry Wallace"
+    },
+    {
+      "title": "Only You",
+      "artist": "Franck Pourcel's French Fiddles",
+      "year": 1959,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 16,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Kylie Christmas",
+      "popularity": 600048,
+      "matchTitle": "Only You (with James Corden)",
+      "matchArtist": "Kylie Minogue"
+    },
+    {
+      "title": "Forty Miles Of Bad Road",
+      "artist": "Duane Eddy And The Rebels",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 15,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "$1,000,000 Worth Of Twang",
+      "popularity": 63651,
+      "matchTitle": "Forty Miles Of Bad Road",
+      "matchArtist": "Duane Eddy"
+    },
+    {
+      "title": "Three Stars",
+      "artist": "Tommy Dee with Carol Kay and the Teen-Aires",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 12,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Talk About a Party - The Crest Records Story",
+      "popularity": 21462,
+      "matchTitle": "Three Stars",
+      "matchArtist": "Tommy Dee"
+    },
+    {
+      "title": "It Was I",
+      "artist": "Skip And Flip",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 16,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Head Above Water",
+      "popularity": 351442,
+      "matchTitle": "It Was In Me",
+      "matchArtist": "Avril Lavigne"
+    },
+    {
+      "title": "Morgen",
+      "artist": "Ivo Robic and The Song-Masters",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 17,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Morgen",
+      "popularity": 454062,
+      "matchTitle": "Morgen",
+      "matchArtist": "Apache 207"
+    },
+    {
+      "title": "Woo-Hoo",
+      "artist": "Rock-A-Teens",
+      "year": 1959,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 16,
+      "weeks": 12,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Pecker",
+      "popularity": 68036,
+      "matchTitle": "Woo-Hoo",
+      "matchArtist": "The Rock-A-Teens"
+    },
+    {
+      "title": "Come Into My Heart",
+      "artist": "Lloyd Price and His Orchestra",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 14,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Love Songs",
+      "popularity": 15480,
+      "matchTitle": "Come Into My Heart",
+      "matchArtist": "Lloyd Price"
+    },
+    {
+      "title": "First Name Initial",
+      "artist": "Annette With The Afterbeats",
+      "year": 1959,
+      "genre": "jazz",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 18,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Compiled, for the New Generations",
+      "popularity": 904,
+      "matchTitle": "First Name Initial",
+      "matchArtist": "Annette Funicello"
+    },
+    {
+      "title": "Small World",
+      "artist": "Johnny Mathis",
+      "year": 1959,
+      "genre": "jazz",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 15,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "Swimming",
+      "popularity": 626009,
+      "matchTitle": "Small Worlds",
+      "matchArtist": "Mac Miller"
+    },
+    {
+      "title": "The Lonely One",
+      "artist": "Duane Eddy His Twangy Guitar And The Rebels",
+      "year": 1959,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 13,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "$1,000,000 Worth Of Twang",
+      "popularity": 55016,
+      "matchTitle": "The Lonely One",
+      "matchArtist": "Duane Eddy"
+    },
+    {
+      "title": "The Wonder Of You",
+      "artist": "Ray Peterson",
+      "year": 1959,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 19,
+      "chartYear": 1959,
+      "deezerGenre": null,
+      "album": "The Wonder of You: Elvis Presley with the Royal Philharmonic Orchestra",
+      "popularity": 530740,
+      "matchTitle": "The Wonder of You",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Wild One",
+      "artist": "Bobby Rydell",
+      "year": 1960,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 16,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Now and Then",
+      "popularity": 2224,
+      "matchTitle": "Wild One",
+      "matchArtist": "Bobby Rydell"
+    },
+    {
+      "title": "Puppy Love",
+      "artist": "Paul Anka",
+      "year": 1960,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 14,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Paul Anka Sings His Big 15 (Remastered)",
+      "popularity": 289493,
+      "matchTitle": "Puppy Love (Remastered)",
+      "matchArtist": "Paul Anka"
+    },
+    {
+      "title": "Greenfields",
+      "artist": "The Brothers Four",
+      "year": 1960,
+      "genre": "folk",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 20,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Greatest Hits",
+      "popularity": 405404,
+      "matchTitle": "Greenfields",
+      "matchArtist": "The Brothers Four"
+    },
+    {
+      "title": "Only The Lonely (Know How I Feel)",
+      "artist": "Roy Orbison",
+      "year": 1960,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 21,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "The Essential Roy Orbison",
+      "popularity": 485022,
+      "matchTitle": "Only the Lonely (Know the Way I Feel)",
+      "matchArtist": "Roy Orbison"
+    },
+    {
+      "title": "Shop Around",
+      "artist": "The Miracles (featuring Bill \"Smokey\" Robinson)",
+      "year": 1960,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 16,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Gold",
+      "popularity": 377132,
+      "matchTitle": "Shop Around",
+      "matchArtist": "The Miracles"
+    },
+    {
+      "title": "A Thousand Stars",
+      "artist": "Kathy Young With The Innocents",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 17,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Top 100 Hits - 1960 Vol.4",
+      "popularity": 20905,
+      "matchTitle": "A Thousand Stars",
+      "matchArtist": "Kathy Young"
+    },
+    {
+      "title": "Because They're Young",
+      "artist": "Duane Eddy And The Rebels",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 15,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "$1,000,000 Worth Of Twang",
+      "popularity": 77956,
+      "matchTitle": "Because They're Young",
+      "matchArtist": "Duane Eddy"
+    },
+    {
+      "title": "The Old Lamplighter",
+      "artist": "The Browns feat. Jim Edward Brown",
+      "year": 1960,
+      "genre": "country",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 15,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "The Three Bells (Remastered)",
+      "popularity": 111083,
+      "matchTitle": "The Old Lamplighter (Remastered)",
+      "matchArtist": "The Browns"
+    },
+    {
+      "title": "A Million To One",
+      "artist": "Jimmy Charles and The Revelletts",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 15,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "A Million To One / Hop Scotch Hop",
+      "popularity": 52610,
+      "matchTitle": "A Million To One",
+      "matchArtist": "Jimmy Charles"
+    },
+    {
+      "title": "Image Of A Girl",
+      "artist": "Safaris with The Phantom's Band",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 18,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Pop Music One Hit Wonders of the 60s 1960-1964, Vol. 1",
+      "popularity": 53052,
+      "matchTitle": "Image Of A Girl",
+      "matchArtist": "The Safaris"
+    },
+    {
+      "title": "Love You So",
+      "artist": "Ron Holden with The Thunderbirds",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 19,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Love You So / My Babe",
+      "popularity": 35173,
+      "matchTitle": "Love You So",
+      "matchArtist": "Ron Holden"
+    },
+    {
+      "title": "You're Sixteen",
+      "artist": "Johnny Burnette",
+      "year": 1960,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 15,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Very Best Of",
+      "popularity": 390815,
+      "matchTitle": "You're Sixteen (You’re Beautiful And You’re Mine)",
+      "matchArtist": "Ringo Starr"
+    },
+    {
+      "title": "Pineapple Princess",
+      "artist": "Annette With The Afterbeats",
+      "year": 1960,
+      "genre": "jazz",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 14,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Hawaiiannette",
+      "popularity": 149979,
+      "matchTitle": "Pineapple Princess",
+      "matchArtist": "Annette Funicello"
+    },
+    {
+      "title": "Dreamin'",
+      "artist": "Johnny Burnette",
+      "year": 1960,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 15,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "after hours",
+      "popularity": 368166,
+      "matchTitle": "dreamin'",
+      "matchArtist": "53 Thieves"
+    },
+    {
+      "title": "Sleep",
+      "artist": "Little Willie John",
+      "year": 1960,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 16,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "The Black Parade",
+      "popularity": 479152,
+      "matchTitle": "Sleep",
+      "matchArtist": "My Chemical Romance"
+    },
+    {
+      "title": "Lady Luck",
+      "artist": "Lloyd Price and His Orchestra",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 13,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "20th Century Masters: The Millennium Collection: Best Of Lloyd Price",
+      "popularity": 36706,
+      "matchTitle": "Lady Luck",
+      "matchArtist": "Lloyd Price"
+    },
+    {
+      "title": "Fame And Fortune",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1960,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 10,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "From Nashville To Memphis - The Essential 60s Masters I",
+      "popularity": 236210,
+      "matchTitle": "Fame and Fortune",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Pepe",
+      "artist": "Duane Eddy His Twangy Guitar And The Rebels",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 12,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "XX",
+      "popularity": 652204,
+      "matchTitle": "Pépélé",
+      "matchArtist": "Fally Ipupa"
+    },
+    {
+      "title": "Look For A Star",
+      "artist": "Billy Vaughn And His Orchestra",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 12,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Look For A Star",
+      "popularity": 104193,
+      "matchTitle": "Look For A Star",
+      "matchArtist": "Billy Vaughn"
+    },
+    {
+      "title": "Question",
+      "artist": "Lloyd Price and His Orchestra",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 11,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Lawdy It's Lloyd - [The Dave Cash Collection]",
+      "popularity": null,
+      "matchTitle": "Question",
+      "matchArtist": "Lloyd Price"
+    },
+    {
+      "title": "I Gotta Know",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1960,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 11,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "From Nashville To Memphis - The Essential 60s Masters I",
+      "popularity": 218574,
+      "matchTitle": "I Gotta Know",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Last Date",
+      "artist": "Lawrence Welk And His Orchestra",
+      "year": 1960,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 11,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "Listening and Dancing, Vol. 1",
+      "popularity": 10290,
+      "matchTitle": "Last Date",
+      "matchArtist": "Lawrence Welk"
+    },
+    {
+      "title": "You Are The Only One",
+      "artist": "Ricky Nelson",
+      "year": 1960,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 8,
+      "chartYear": 1960,
+      "deezerGenre": null,
+      "album": "THE ONE",
+      "popularity": 365031,
+      "matchTitle": "You are the only one",
+      "matchArtist": "Sergey Lazarev"
+    },
+    {
+      "title": "I Like It Like That, Part 1",
+      "artist": "Chris Kenner",
+      "year": 1961,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 17,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Invasion of Privacy",
+      "popularity": 842038,
+      "matchTitle": "I Like It",
+      "matchArtist": "Cardi B"
+    },
+    {
+      "title": "My True Story",
+      "artist": "The Jive Five With Joe Rene And Orchestra",
+      "year": 1961,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 19,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Collectors Gold Series",
+      "popularity": 94957,
+      "matchTitle": "My True Story",
+      "matchArtist": "The Jive Five"
+    },
+    {
+      "title": "Goodbye Cruel World",
+      "artist": "James Darren",
+      "year": 1961,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 17,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "The Wall",
+      "popularity": 530023,
+      "matchTitle": "Goodbye Cruel World",
+      "matchArtist": "Pink Floyd"
+    },
+    {
+      "title": "Mexico",
+      "artist": "Bob Moore and His Orch.",
+      "year": 1961,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 15,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Le monde Chico",
+      "popularity": 824375,
+      "matchTitle": "Mexico",
+      "matchArtist": "PNL"
+    },
+    {
+      "title": "I'll Be There",
+      "artist": "Damita Jo",
+      "year": 1961,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 9,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "The Definitive Collection",
+      "popularity": 718964,
+      "matchTitle": "I'll Be There",
+      "matchArtist": "Jackson 5"
+    },
+    {
+      "title": "I Don't Know Why",
+      "artist": "Linda Scott",
+      "year": 1961,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 14,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Evolve",
+      "popularity": 583807,
+      "matchTitle": "I Don’t Know Why",
+      "matchArtist": "Imagine Dragons"
+    },
+    {
+      "title": "Smoky Places",
+      "artist": "The Corsairs feat. Jay \"Bird\" Uzzell",
+      "year": 1961,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 15,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Smoky Places (Remastered)",
+      "popularity": 1460,
+      "matchTitle": "Smoky Places (Remastered)",
+      "matchArtist": "The Corsairs"
+    },
+    {
+      "title": "Flaming Star",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1961,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 7,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Elvis Sings Flaming Star",
+      "popularity": 214157,
+      "matchTitle": "Flaming Star",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "'Til",
+      "artist": "The Angels",
+      "year": 1961,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 14,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Human The Double Album",
+      "popularity": 551202,
+      "matchTitle": "'Til You Can't",
+      "matchArtist": "Cody Johnson"
+    },
+    {
+      "title": "Little Boy Sad",
+      "artist": "Johnny Burnette",
+      "year": 1961,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 9,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Untitled (Rise)",
+      "popularity": 428201,
+      "matchTitle": "Little Boy",
+      "matchArtist": "Sault"
+    },
+    {
+      "title": "Girl Of My Best Friend",
+      "artist": "Ral Donner",
+      "year": 1961,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 11,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "From Nashville To Memphis - The Essential 60s Masters I",
+      "popularity": 394271,
+      "matchTitle": "The Girl of My Best Friend",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Rock-A-Hula Baby",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1961,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 9,
+      "chartYear": 1961,
+      "deezerGenre": null,
+      "album": "Blue Hawaii",
+      "popularity": 255039,
+      "matchTitle": "Rock-A-Hula Baby",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Sherry",
+      "artist": "The 4 Seasons",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 14,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 562854,
+      "matchTitle": "Sherry",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Big Girls Don't Cry",
+      "artist": "The 4 Seasons",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 16,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 679071,
+      "matchTitle": "Big Girls Don't Cry",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "The Stripper",
+      "artist": "David Rose and His Orchestra",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 17,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "The David Rose Centennial Recordings",
+      "popularity": 112150,
+      "matchTitle": "The Stripper",
+      "matchArtist": "David Rose Project Orchestra"
+    },
+    {
+      "title": "Telstar",
+      "artist": "The Tornadoes",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 16,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "Six Pack: The Roots of Britpop - EP",
+      "popularity": null,
+      "matchTitle": "Telstar",
+      "matchArtist": "The Tornadoes"
+    },
+    {
+      "title": "The Wah Watusi",
+      "artist": "The Orlons",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 14,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "The Wah-Watusi - Single",
+      "popularity": null,
+      "matchTitle": "The Wah-Watusi",
+      "matchArtist": "The Orlons"
+    },
+    {
+      "title": "She's Not You",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1962,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 10,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "Elvis 30 #1 Hits",
+      "popularity": 362984,
+      "matchTitle": "She's Not You",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "It's Up To You",
+      "artist": "Rick Nelson",
+      "year": 1962,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 12,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "Рваные джинсы",
+      "popularity": 625684,
+      "matchTitle": "Рваные джинсы",
+      "matchArtist": "Элджей"
+    },
+    {
+      "title": "The Lonely Bull (El Solo Torro)",
+      "artist": "Herb Alpert And Tijuana Brass",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 14,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "My American Pop Hits",
+      "popularity": 17252,
+      "matchTitle": "The Lonely Bull (El Solo Torro)",
+      "matchArtist": "The Tijuana Brass"
+    },
+    {
+      "title": "Conscience",
+      "artist": "James Darren",
+      "year": 1962,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 10,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "Conscience (feat. Tekitha) (MEDUZA & Ale De Tuglie Remix)",
+      "popularity": 518941,
+      "matchTitle": "Conscience (feat. Tekitha) (MEDUZA & Ale De Tuglie Remix)",
+      "matchArtist": "Armand Van Helden"
+    },
+    {
+      "title": "(Dance With The) Guitar Man",
+      "artist": "Duane Eddy and the Rebelettes",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 16,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "Dance With the Guitar Man",
+      "popularity": 25730,
+      "matchTitle": "(Dance With The) Guitar Man",
+      "matchArtist": "Duane Eddy"
+    },
+    {
+      "title": "Hide 'Nor Hair",
+      "artist": "Ray Charles and his Orchestra",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 7,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "True Genius",
+      "popularity": 253242,
+      "matchTitle": "Hide Nor Hair",
+      "matchArtist": "Ray Charles"
+    },
+    {
+      "title": "I've Got A Woman (Part I)",
+      "artist": "Jimmy McGriff",
+      "year": 1962,
+      "genre": "jazz",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 9,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "The Best of Ray Charles: The Atlantic Years",
+      "popularity": 718462,
+      "matchTitle": "I've Got a Woman",
+      "matchArtist": "Ray Charles"
+    },
+    {
+      "title": "Walk On The Wild Side (Part 1)",
+      "artist": "Jimmy Smith And The Big Band",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 13,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "Transformer",
+      "popularity": 773298,
+      "matchTitle": "Walk On the Wild Side",
+      "matchArtist": "Lou Reed"
+    },
+    {
+      "title": "Tell Me",
+      "artist": "Dick and DeeDee",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 14,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "Groove Theory",
+      "popularity": 644437,
+      "matchTitle": "Tell Me",
+      "matchArtist": "Groove Theory"
+    },
+    {
+      "title": "Santa Claus Is Coming To Town",
+      "artist": "The 4 Seasons",
+      "year": 1962,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 3,
+      "chartYear": 1962,
+      "deezerGenre": null,
+      "album": "The Four Seasons' Christmas Album",
+      "popularity": 328287,
+      "matchTitle": "Santa Claus Is Coming to Town",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Walk Like A Man",
+      "artist": "The 4 Seasons",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 13,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 520933,
+      "matchTitle": "Walk Like a Man",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Fingertips - Pt 2",
+      "artist": "Little Stevie Wonder",
+      "year": 1963,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 15,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "The Jazz Soul Of Little Stevie",
+      "popularity": 159062,
+      "matchTitle": "Fingertips (Original Studio Version)",
+      "matchArtist": "Stevie Wonder"
+    },
+    {
+      "title": "I Will Follow Him",
+      "artist": "Little Peggy March",
+      "year": 1963,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 14,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "I Will Follow Him",
+      "popularity": 510251,
+      "matchTitle": "I Will Follow Him",
+      "matchArtist": "Peggy March"
+    },
+    {
+      "title": "Hello Mudduh, Hello Fadduh! (A Letter From Camp)",
+      "artist": "Allan Sherman",
+      "year": 1963,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 10,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "In Concert, My Son the Nut, Allan Sherman - EP",
+      "popularity": null,
+      "matchTitle": "Hello Mudduh Hello Fadduh (A Funny Letter from Camp Granada)",
+      "matchArtist": "Allan Sherman"
+    },
+    {
+      "title": "Candy Girl",
+      "artist": "The 4 Seasons",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 13,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 459316,
+      "matchTitle": "Candy Girl",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Tie Me Kangaroo Down, Sport",
+      "artist": "Rolf Harris",
+      "year": 1963,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 11,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Tie Me Kangaroo Down, Sport - Single",
+      "popularity": null,
+      "matchTitle": "Tie Me Kangaroo Down, Sport",
+      "matchArtist": "Rolf Harris"
+    },
+    {
+      "title": "Cry Baby",
+      "artist": "Garnet Mimms & The Enchanters",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 14,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Wiped Out!",
+      "popularity": 695615,
+      "matchTitle": "Cry Baby",
+      "matchArtist": "The Neighbourhood"
+    },
+    {
+      "title": "Young Lovers",
+      "artist": "Paul and Paula",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 10,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Reggae Anthology: The Sweet Sound Of Cocoa Tea",
+      "popularity": 411565,
+      "matchTitle": "Young Lover",
+      "matchArtist": "King Jammy"
+    },
+    {
+      "title": "Donna The Prima Donna",
+      "artist": "Dion (Di Muci)",
+      "year": 1963,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 11,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Bronx Blues: The Columbia Recordings (1962-1965)",
+      "popularity": 223520,
+      "matchTitle": "Donna the Prima Donna",
+      "matchArtist": "Dion"
+    },
+    {
+      "title": "Mockingbird",
+      "artist": "Inez Foxx with Charlie Foxx",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 18,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Curtain Call: The Hits",
+      "popularity": 930180,
+      "matchTitle": "Mockingbird",
+      "matchArtist": "Eminem"
+    },
+    {
+      "title": "More",
+      "artist": "Kai Winding & Orchestra",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 15,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "BREAK EVEN",
+      "popularity": 641667,
+      "matchTitle": "More",
+      "matchArtist": "ILLIT"
+    },
+    {
+      "title": "One Broken Heart For Sale",
+      "artist": "Elvis Presley With The Mello Men",
+      "year": 1963,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 9,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "It Happened at the World's Fair",
+      "popularity": 97243,
+      "matchTitle": "One Broken Heart for Sale",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "A Walkin' Miracle",
+      "artist": "The Essex feat. Anita Humes",
+      "year": 1963,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 10,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "A Walkin' Miracle",
+      "popularity": 47632,
+      "matchTitle": "A Walkin' Miracle",
+      "matchArtist": "The Essex"
+    },
+    {
+      "title": "Frankie And Johnny",
+      "artist": "Sam Cooke",
+      "year": 1963,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 11,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "The Essential Jimmie Rodgers",
+      "popularity": 398058,
+      "matchTitle": "Frankie and Johnny",
+      "matchArtist": "Jimmie Rodgers"
+    },
+    {
+      "title": "Young And In Love",
+      "artist": "Dick and DeeDee",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 11,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "ORQUÍDEAS",
+      "popularity": 402587,
+      "matchTitle": "Young Rich & In Love",
+      "matchArtist": "Kali Uchis"
+    },
+    {
+      "title": "Have You Heard",
+      "artist": "The Duprees feat. Joey Vann",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 10,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Collector's Series: The Duprees",
+      "popularity": 165856,
+      "matchTitle": "Have You Heard",
+      "matchArtist": "The Duprees"
+    },
+    {
+      "title": "Prisoner Of Love",
+      "artist": "James Brown And The Famous Flames",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 11,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Ballads",
+      "popularity": 63781,
+      "matchTitle": "Prisoner Of Love",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "Don't Set Me Free",
+      "artist": "Ray Charles and his Orchestra",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 8,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Ray Charles: The Jazz Piano Legend",
+      "popularity": 191132,
+      "matchTitle": "Don't Set Me Free",
+      "matchArtist": "Ray Charles"
+    },
+    {
+      "title": "Ain't That A Shame!",
+      "artist": "The 4 Seasons",
+      "year": 1963,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 9,
+      "chartYear": 1963,
+      "deezerGenre": null,
+      "album": "Jersey Beat: The Music Of Frankie Valli and The Four Seasons",
+      "popularity": 181763,
+      "matchTitle": "Ain't That a Shame (2007 Remaster)",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Rag Doll",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 12,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 420191,
+      "matchTitle": "Rag Doll",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Dawn (Go Away)",
+      "artist": "The 4 Seasons",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 13,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 440402,
+      "matchTitle": "Dawn (Go Away)",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Java",
+      "artist": "Al (He's the King) Hirt",
+      "year": 1964,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 16,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "J’avais juste envie d’écrire.",
+      "popularity": 687450,
+      "matchTitle": "J’avais juste envie d’écrire.",
+      "matchArtist": "Damso"
+    },
+    {
+      "title": "Ronnie",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 10,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 425854,
+      "matchTitle": "Ronnie",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Little Children",
+      "artist": "Billy J. Kramer With The Dakotas",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 15,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "Do You Want To Know A Secret",
+      "popularity": 77730,
+      "matchTitle": "Little Children",
+      "matchArtist": "Billy J. Kramer"
+    },
+    {
+      "title": "Bad To Me",
+      "artist": "Billy J. Kramer With The Dakotas",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 10,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "EMI Legends Rock 'n' Roll Seris - The Definitive Collection",
+      "popularity": 328661,
+      "matchTitle": "Bad to Me",
+      "matchArtist": "Billy J Kramer"
+    },
+    {
+      "title": "Save It For Me",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 8,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 416186,
+      "matchTitle": "Save It for Me",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Kissin' Cousins",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1964,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 9,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "Kissin' Cousins",
+      "popularity": 72778,
+      "matchTitle": "Kissin' Cousins (No. 2)",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Ask Me",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1964,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 12,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "Elvis' Gold Records, Vol. 4",
+      "popularity": 103225,
+      "matchTitle": "Ask Me",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Stay",
+      "artist": "The 4 Seasons",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 16,
+      "weeks": 11,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "Don't Be Dumb",
+      "popularity": 725793,
+      "matchTitle": "STAY HERE 4 LIFE (feat. Brent Faiyaz)",
+      "matchArtist": "A$AP Rocky"
+    },
+    {
+      "title": "Big Man In Town",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 7,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "Jersey Boys Original Broadway Cast Recording",
+      "popularity": 222719,
+      "matchTitle": "Big Man in Town",
+      "matchArtist": "The Four Seasons"
+    },
+    {
+      "title": "What'd I Say",
+      "artist": "Elvis Presley With The Jubilee Four And Carole Lombard Quartet",
+      "year": 1964,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 6,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "Elvis At The Movies",
+      "popularity": 167161,
+      "matchTitle": "What'd I Say",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "From A Window",
+      "artist": "Billy J. Kramer With The Dakotas",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 10,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "EMI Legends Rock 'n' Roll Seris - The Definitive Collection",
+      "popularity": 47705,
+      "matchTitle": "From a Window",
+      "matchArtist": "Billy J Kramer"
+    },
+    {
+      "title": "Out Of Sight",
+      "artist": "James Brown And His Orchestra",
+      "year": 1964,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 10,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "The Singles Vol. 3: 1964-1965",
+      "popularity": 285395,
+      "matchTitle": "Out Of Sight (Single Version)",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "Tell Me (You're Coming Back)",
+      "artist": "The Rolling Stones",
+      "year": 1964,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 10,
+      "chartYear": 1964,
+      "deezerGenre": null,
+      "album": "Singles 1963-1965",
+      "popularity": 42589,
+      "matchTitle": "Tell Me (Original Single Mono Version)",
+      "matchArtist": "The Rolling Stones"
+    },
+    {
+      "title": "Let's Hang On!",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1965,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 16,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 443782,
+      "matchTitle": "Let's Hang On",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Papa's Got A Brand New Bag (Part I)",
+      "artist": "James Brown And The Famous Flames",
+      "year": 1965,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 13,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "Best Of",
+      "popularity": 598890,
+      "matchTitle": "Papa's Got A Brand New Bag (Pt. 1)",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "You Turn Me On (Turn On Song)",
+      "artist": "Ian Whitcomb And Bluesville",
+      "year": 1965,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 13,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "K-tel Classics",
+      "popularity": 32617,
+      "matchTitle": "You Turn Me on (Turn On Song)",
+      "matchArtist": "Ian Whitcomb"
+    },
+    {
+      "title": "You've Got To Hide Your Love Away",
+      "artist": "The Silkie",
+      "year": 1965,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 10,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "Help! (Remastered 2009)",
+      "popularity": 505163,
+      "matchTitle": "You've Got To Hide Your Love Away (Remastered 2009)",
+      "matchArtist": "The Beatles"
+    },
+    {
+      "title": "(Such An) Easy Question",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1965,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 8,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "Pot Luck",
+      "popularity": 104746,
+      "matchTitle": "(Such An) Easy Question",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Hang On Sloopy",
+      "artist": "Ramsey Lewis Trio",
+      "year": 1965,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 8,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "The Essential Ramsey Lewis",
+      "popularity": 269632,
+      "matchTitle": "Hang on Sloopy",
+      "matchArtist": "Ramsey Lewis"
+    },
+    {
+      "title": "Bye, Bye, Baby (Baby, Goodbye)",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1965,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 9,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 447042,
+      "matchTitle": "Bye Bye Baby (Baby Goodbye)",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Puppet On A String",
+      "artist": "Elvis Presley With The Jordanaires",
+      "year": 1965,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 10,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "Girl Happy",
+      "popularity": 104076,
+      "matchTitle": "Puppet on a String",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Midnight Special",
+      "artist": "Johnny Rivers",
+      "year": 1965,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 8,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "Willy And The Poor Boys (Expanded Edition)",
+      "popularity": 386169,
+      "matchTitle": "Midnight Special",
+      "matchArtist": "Creedence Clearwater Revival"
+    },
+    {
+      "title": "Do The Clam",
+      "artist": "Elvis Presley With The Jordanaires, Jubilee Four & Carol Lombard Trio",
+      "year": 1965,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 8,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "Girl Happy",
+      "popularity": 75317,
+      "matchTitle": "Do the Clam",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Home Of The Brave",
+      "artist": "Jody Miller",
+      "year": 1965,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 9,
+      "chartYear": 1965,
+      "deezerGenre": null,
+      "album": "The Essential Toto",
+      "popularity": 396875,
+      "matchTitle": "Home of the Brave",
+      "matchArtist": "Toto"
+    },
+    {
+      "title": "I'm So Lonesome I Could Cry",
+      "artist": "B.J. Thomas And The Triumphs",
+      "year": 1966,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 13,
+      "chartYear": 1966,
+      "deezerGenre": null,
+      "album": "American IV: The Man Comes Around",
+      "popularity": 366325,
+      "matchTitle": "I'm So Lonesome I Could Cry (Album Version)",
+      "matchArtist": "Johnny Cash"
+    },
+    {
+      "title": "Working My Way Back To You",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1966,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 9,
+      "chartYear": 1966,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 450469,
+      "matchTitle": "Working My Way Back to You",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "I've Got You Under My Skin",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1966,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 10,
+      "chartYear": 1966,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 431170,
+      "matchTitle": "I've Got You Under My Skin",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Rain On The Roof",
+      "artist": "The Lovin' Spoonful",
+      "year": 1966,
+      "genre": "folk",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 10,
+      "chartYear": 1966,
+      "deezerGenre": null,
+      "album": "Rain to fall asleep",
+      "popularity": 625767,
+      "matchTitle": "Rain on the roof",
+      "matchArtist": "Deezer"
+    },
+    {
+      "title": "Tell It To The Rain",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1966,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 10,
+      "chartYear": 1966,
+      "deezerGenre": null,
+      "album": "Jersey Beat: The Music Of Frankie Valli and The Four Seasons",
+      "popularity": 122785,
+      "matchTitle": "Tell It to the Rain (2007 Remaster)",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Opus 17 (Don't You Worry 'Bout Me)",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1966,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 8,
+      "chartYear": 1966,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 421329,
+      "matchTitle": "Opus 17 (Don't You Worry 'Bout Me)",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "All I See Is You",
+      "artist": "Dusty Springfield",
+      "year": 1966,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 8,
+      "chartYear": 1966,
+      "deezerGenre": null,
+      "album": "Geronimo",
+      "popularity": 515081,
+      "matchTitle": "All I See Is You",
+      "matchArtist": "Shane Smith & the Saints"
+    },
+    {
+      "title": "Come Back When You Grow Up",
+      "artist": "Bobby Vee And The Strangers",
+      "year": 1967,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 16,
+      "chartYear": 1967,
+      "deezerGenre": null,
+      "album": "Very Best Of",
+      "popularity": 92046,
+      "matchTitle": "Come Back When You Grow Up",
+      "matchArtist": "Bobby Vee"
+    },
+    {
+      "title": "Cold Sweat - Part 1",
+      "artist": "James Brown And The Famous Flames",
+      "year": 1967,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 12,
+      "chartYear": 1967,
+      "deezerGenre": null,
+      "album": "Best Of",
+      "popularity": 314600,
+      "matchTitle": "Cold Sweat (1967 Album Version - edit)",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "C'mon Marianne",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1967,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 10,
+      "chartYear": 1967,
+      "deezerGenre": null,
+      "album": "The Very Best of Frankie Valli & The 4 Seasons",
+      "popularity": 406746,
+      "matchTitle": "C'mon Marianne",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "(The Lights Went Out In) Massachusetts",
+      "artist": "Bee Gees",
+      "year": 1967,
+      "genre": "funk",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 8,
+      "chartYear": 1967,
+      "deezerGenre": null,
+      "album": "The Ultimate Bee Gees",
+      "popularity": 614185,
+      "matchTitle": "Massachusetts",
+      "matchArtist": "Bee Gees"
+    },
+    {
+      "title": "Beggin'",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1967,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 16,
+      "weeks": 9,
+      "chartYear": 1967,
+      "deezerGenre": null,
+      "album": "Jersey Boys Original Broadway Cast Recording",
+      "popularity": 356114,
+      "matchTitle": "Beggin'",
+      "matchArtist": "The Four Seasons"
+    },
+    {
+      "title": "Do It Again A Little Bit Slower",
+      "artist": "Jon & Robin And The In Crowd",
+      "year": 1967,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 10,
+      "chartYear": 1967,
+      "deezerGenre": null,
+      "album": "The Soul of a Boy and Girl",
+      "popularity": 142552,
+      "matchTitle": "Do It Again a Little Bit Slower",
+      "matchArtist": "Jon & Robin"
+    },
+    {
+      "title": "Wild Thing",
+      "artist": "Senator Bobby feat. Bill Minkin",
+      "year": 1967,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 7,
+      "chartYear": 1967,
+      "deezerGenre": null,
+      "album": "Boston Soul With The Hardly-Worthit Players",
+      "popularity": 21939,
+      "matchTitle": "Wild Thing",
+      "matchArtist": "Senator Bobby"
+    },
+    {
+      "title": "Love Is Blue (L'amour Est Bleu)",
+      "artist": "Paul Mauriat And His Orchestra",
+      "year": 1968,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 18,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "Love Is Blue",
+      "popularity": 270653,
+      "matchTitle": "Love Is Blue",
+      "matchArtist": "Paul Mauriat"
+    },
+    {
+      "title": "The Horse",
+      "artist": "Cliff Nobles & Co.",
+      "year": 1968,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 14,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "The Phil-LA of Soul Singles Collection 1968-1972",
+      "popularity": 193060,
+      "matchTitle": "The Horse",
+      "matchArtist": "Cliff Nobles"
+    },
+    {
+      "title": "I Got The Feelin'",
+      "artist": "James Brown And The Famous Flames",
+      "year": 1968,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 12,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "20 All-Time Greatest Hits!",
+      "popularity": 215386,
+      "matchTitle": "I Got The Feelin'",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "Licking Stick - Licking Stick (Part 1)",
+      "artist": "James Brown And The Famous Flames",
+      "year": 1968,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 8,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "Maceo Parker: Funk Overlord",
+      "popularity": 139000,
+      "matchTitle": "Licking Stick - Licking Stick (Pt. 1 / Stereo)",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "Playboy",
+      "artist": "Gene And Debbe",
+      "year": 1968,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 16,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "Sin Rumbo",
+      "popularity": 366163,
+      "matchTitle": "PLAYBOY",
+      "matchArtist": "Daniel Garcia"
+    },
+    {
+      "title": "Always Together",
+      "artist": "The Dells",
+      "year": 1968,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 8,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "always together",
+      "popularity": 381352,
+      "matchTitle": "always together",
+      "matchArtist": "sea martino"
+    },
+    {
+      "title": "Papa's Got A Brand New Bag",
+      "artist": "Otis Redding",
+      "year": 1968,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 9,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "Best Of",
+      "popularity": 598890,
+      "matchTitle": "Papa's Got A Brand New Bag (Pt. 1)",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "Will You Love Me Tomorrow",
+      "artist": "The 4 Seasons feat. the \"Sound of Frankie Valli\"",
+      "year": 1968,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 8,
+      "chartYear": 1968,
+      "deezerGenre": null,
+      "album": "The Definitive Pop Collection",
+      "popularity": 179820,
+      "matchTitle": "Will You Love Me Tomorrow? (2006 Remaster)",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "Give Peace A Chance",
+      "artist": "Plastic Ono Band",
+      "year": 1969,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 9,
+      "chartYear": 1969,
+      "deezerGenre": null,
+      "album": "Signature Box",
+      "popularity": 484433,
+      "matchTitle": "Give Peace A Chance (Remastered 2010)",
+      "matchArtist": "John Lennon"
+    },
+    {
+      "title": "Evil Woman Don't Play Your Games With Me",
+      "artist": "Crow",
+      "year": 1969,
+      "genre": "metal",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 15,
+      "chartYear": 1969,
+      "deezerGenre": null,
+      "album": "Crow Music",
+      "popularity": 25469,
+      "matchTitle": "Evil Woman",
+      "matchArtist": "Crow"
+    },
+    {
+      "title": "The Long And Winding Road/For You Blue",
+      "artist": "The Beatles",
+      "year": 1970,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 10,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Let It Be",
+      "popularity": null,
+      "matchTitle": "The Long and Winding Road",
+      "matchArtist": "The Beatles"
+    },
+    {
+      "title": "The Love You Save/I Found That Girl",
+      "artist": "Jackson 5",
+      "year": 1970,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 13,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "ABC",
+      "popularity": null,
+      "matchTitle": "The Love You Save",
+      "matchArtist": "Jackson 5"
+    },
+    {
+      "title": "I Think I Love You",
+      "artist": "The Partridge Family Starring Shirley Jones feat. David Cassidy",
+      "year": 1970,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 19,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Come On Get Happy! The Very Best Of The Partridge Family",
+      "popularity": 300603,
+      "matchTitle": "I Think I Love You",
+      "matchArtist": "The Partridge Family"
+    },
+    {
+      "title": "Lookin' Out My Back Door/Long As I Can See The Light",
+      "artist": "Creedence Clearwater Revival",
+      "year": 1970,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 13,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Cosmo's Factory",
+      "popularity": null,
+      "matchTitle": "Lookin' Out My Back Door",
+      "matchArtist": "Creedence Clearwater Revival"
+    },
+    {
+      "title": "The Letter",
+      "artist": "Joe Cocker with Leon Russell & The Shelter People",
+      "year": 1970,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 12,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Mad Dogs & Englishmen (Deluxe Edition)",
+      "popularity": 271876,
+      "matchTitle": "The Letter (Stereo Mix)",
+      "matchArtist": "Joe Cocker"
+    },
+    {
+      "title": "Cry Me A River",
+      "artist": "Joe Cocker",
+      "year": 1970,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 9,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Justified",
+      "popularity": 831161,
+      "matchTitle": "Cry Me a River",
+      "matchArtist": "Justin Timberlake"
+    },
+    {
+      "title": "Walk A Mile In My Shoes",
+      "artist": "Joe South and The Believers",
+      "year": 1970,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 11,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Don't It Make You Want To Go Home",
+      "popularity": 99935,
+      "matchTitle": "Walk A Mile In My Shoes",
+      "matchArtist": "Joe South"
+    },
+    {
+      "title": "Superstar",
+      "artist": "Murray Head With The Trinidad Singers",
+      "year": 1970,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 31,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Jesus Christ Superstar (50th Anniversary / Deluxe)",
+      "popularity": 213837,
+      "matchTitle": "Superstar (Remastered 2021)",
+      "matchArtist": "Murray Head"
+    },
+    {
+      "title": "Look What They've Done To My Song Ma",
+      "artist": "The New Seekers feat. Eve Graham",
+      "year": 1970,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 12,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Beautiful People",
+      "popularity": 15465,
+      "matchTitle": "Look What They've Done to My Song, Ma",
+      "matchArtist": "The New Seekers"
+    },
+    {
+      "title": "Hi-De-Ho",
+      "artist": "Blood, Sweat & Tears",
+      "year": 1970,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 8,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Blood, Sweat And Tears 3",
+      "popularity": 167476,
+      "matchTitle": "Hi-De-Ho",
+      "matchArtist": "Blood, Sweat & Tears"
+    },
+    {
+      "title": "Be My Baby",
+      "artist": "Andy Kim",
+      "year": 1970,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 11,
+      "chartYear": 1970,
+      "deezerGenre": null,
+      "album": "Be My Baby: The Very Best of The Ronettes",
+      "popularity": 840756,
+      "matchTitle": "Be My Baby",
+      "matchArtist": "The Ronettes"
+    },
+    {
+      "title": "Uncle Albert/Admiral Halsey",
+      "artist": "Paul & Linda McCartney",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 13,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "RAM",
+      "popularity": 599335,
+      "matchTitle": "Uncle Albert / Admiral Halsey (Medley)",
+      "matchArtist": "Paul McCartney"
+    },
+    {
+      "title": "American Pie (Parts I & II)",
+      "artist": "Don McLean",
+      "year": 1971,
+      "genre": "folk",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 19,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "American Pie",
+      "popularity": null,
+      "matchTitle": "American Pie (Full Length Version)",
+      "matchArtist": "Don McLean"
+    },
+    {
+      "title": "Put Your Hand In The Hand",
+      "artist": "Ocean",
+      "year": 1971,
+      "genre": "metal",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 14,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Put Your Hand in the Hand",
+      "popularity": null,
+      "matchTitle": "Put Your Hand in the Hand",
+      "matchArtist": "Ocean"
+    },
+    {
+      "title": "Superstar/Bless The Beasts And Children",
+      "artist": "Carpenters",
+      "year": 1971,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 21,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "A Song For You",
+      "popularity": null,
+      "matchTitle": "Bless the Beasts and Children",
+      "matchArtist": "Carpenters"
+    },
+    {
+      "title": "Doesn't Somebody Want To Be Wanted",
+      "artist": "The Partridge Family Starring Shirley Jones feat. David Cassidy",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 12,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Up To Date",
+      "popularity": 144283,
+      "matchTitle": "Doesn't Somebody Want to Be Wanted",
+      "matchArtist": "The Partridge Family"
+    },
+    {
+      "title": "Sweet And Innocent",
+      "artist": "Donny Osmond of The Osmonds",
+      "year": 1971,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 16,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Osmonds",
+      "popularity": 11182,
+      "matchTitle": "Sweet and Innocent",
+      "matchArtist": "The Osmonds"
+    },
+    {
+      "title": "I'll Meet You Halfway",
+      "artist": "The Partridge Family Starring Shirley Jones feat. David Cassidy",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 9,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Up To Date",
+      "popularity": 143159,
+      "matchTitle": "I'll Meet You Halfway",
+      "matchArtist": "The Partridge Family"
+    },
+    {
+      "title": "Power To The People",
+      "artist": "John Lennon/Plastic Ono Band Yoko Ono/Plastic Ono Band",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 9,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "GIMME SOME TRUTH. (Deluxe)",
+      "popularity": 313404,
+      "matchTitle": "Power To The People (Ultimate Mix)",
+      "matchArtist": "John Lennon"
+    },
+    {
+      "title": "Never Ending Song Of Love",
+      "artist": "Delaney & Bonnie & Friends",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 15,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Motel Shot",
+      "popularity": 169006,
+      "matchTitle": "Never Ending Song of Love",
+      "matchArtist": "Delaney & Bonnie"
+    },
+    {
+      "title": "I Woke Up In Love This Morning",
+      "artist": "The Partridge Family Starring Shirley Jones feat. David Cassidy",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 11,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Come On Get Happy! The Very Best Of The Partridge Family",
+      "popularity": 119450,
+      "matchTitle": "I Woke Up in Love This Morning",
+      "matchArtist": "The Partridge Family"
+    },
+    {
+      "title": "Rings",
+      "artist": "Cymarron",
+      "year": 1971,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 12,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Rings Of Saturn",
+      "popularity": 360191,
+      "matchTitle": "Rings Of Saturn",
+      "matchArtist": "Soccer Mommy"
+    },
+    {
+      "title": "It's One Of Those Nights (Yes Love)",
+      "artist": "The Partridge Family Starring Shirley Jones feat. David Cassidy",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 8,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Shopping Bag",
+      "popularity": 77414,
+      "matchTitle": "It's One of Those Nights (Yes Love)",
+      "matchArtist": "The Partridge Family"
+    },
+    {
+      "title": "Eighteen",
+      "artist": "Alice Cooper",
+      "year": 1971,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 13,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Breakfast Special",
+      "popularity": 380409,
+      "matchTitle": "Eighteen With A Bullet",
+      "matchArtist": "Pete Wingfield"
+    },
+    {
+      "title": "Double Barrel",
+      "artist": "Dave & Ansil Collins",
+      "year": 1971,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 11,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "Reggae Anthology: Winston Riley - Quintessential Techniques",
+      "popularity": 354692,
+      "matchTitle": "Double Barrel (Album)",
+      "matchArtist": "Dave & Ansel Collins"
+    },
+    {
+      "title": "Make It Funky (Part 1)",
+      "artist": "James Brown",
+      "year": 1971,
+      "genre": "funk",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 9,
+      "chartYear": 1971,
+      "deezerGenre": null,
+      "album": "20 All-Time Greatest Hits!",
+      "popularity": 209508,
+      "matchTitle": "Make It Funky (Pt. 1)",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "The Candy Man",
+      "artist": "Sammy Davis, Jr. with The Mike Curb Congregation",
+      "year": 1972,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 21,
+      "chartYear": 1972,
+      "deezerGenre": null,
+      "album": "Lounge Legends: Sammy Davis Jr.",
+      "popularity": 321643,
+      "matchTitle": "The Candy Man",
+      "matchArtist": "Sammy Davis Jr."
+    },
+    {
+      "title": "Betcha By Golly, Wow",
+      "artist": "The Stylistics feat. Russell Thompkins,Jr.",
+      "year": 1972,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 16,
+      "chartYear": 1972,
+      "deezerGenre": null,
+      "album": "The Very Best Of the Stylistics...And More!",
+      "popularity": 465500,
+      "matchTitle": "Betcha By Golly, Wow",
+      "matchArtist": "The Stylistics"
+    },
+    {
+      "title": "Why Can't We Live Together",
+      "artist": "Timmy Thomas",
+      "year": 1972,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 15,
+      "chartYear": 1972,
+      "deezerGenre": null,
+      "album": "Sampled Soul",
+      "popularity": null,
+      "matchTitle": "Why Can't We Live Together",
+      "matchArtist": "Timmy Thomas"
+    },
+    {
+      "title": "Get On The Good Foot-Part 1",
+      "artist": "James Brown",
+      "year": 1972,
+      "genre": "funk",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 14,
+      "chartYear": 1972,
+      "deezerGenre": null,
+      "album": "Get On The Good Foot",
+      "popularity": 355126,
+      "matchTitle": "Get On The Good Foot (Pt.1 & 2)",
+      "matchArtist": "James Brown"
+    },
+    {
+      "title": "Taurus",
+      "artist": "Dennis Coffey & The Detroit Guitar Band",
+      "year": 1972,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 12,
+      "chartYear": 1972,
+      "deezerGenre": null,
+      "album": "TAURUS/ ÚNICA",
+      "popularity": 447584,
+      "matchTitle": "Taurus",
+      "matchArtist": "Duquesa"
+    },
+    {
+      "title": "Keep On Truckin' (Part 1)",
+      "artist": "Eddie Kendricks",
+      "year": 1973,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 19,
+      "chartYear": 1973,
+      "deezerGenre": null,
+      "album": "Eddie Kendricks",
+      "popularity": null,
+      "matchTitle": "Keep on Truckin'",
+      "matchArtist": "Eddie Kendricks"
+    },
+    {
+      "title": "Pillow Talk",
+      "artist": "Sylvia (r&b)",
+      "year": 1973,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 21,
+      "chartYear": 1973,
+      "deezerGenre": null,
+      "album": "Pillow Talk: The Sensuous Sounds Of Sylvia",
+      "popularity": 196824,
+      "matchTitle": "Pillow Talk",
+      "matchArtist": "Sylvia"
+    },
+    {
+      "title": "Love Song",
+      "artist": "Anne Murray",
+      "year": 1973,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 17,
+      "chartYear": 1973,
+      "deezerGenre": null,
+      "album": "Little Voice",
+      "popularity": 701537,
+      "matchTitle": "Love Song",
+      "matchArtist": "Sara Bareilles"
+    },
+    {
+      "title": "Trying To Hold On To My Woman",
+      "artist": "Lamont Dozier",
+      "year": 1973,
+      "genre": "jazz",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 18,
+      "chartYear": 1973,
+      "deezerGenre": null,
+      "album": "Out Here On My Own",
+      "popularity": 98134,
+      "matchTitle": "Trying To Hold On To My Woman",
+      "matchArtist": "Lamont Dozier"
+    },
+    {
+      "title": "Theme From Cleopatra Jones",
+      "artist": "Joe Simon feat. The Mainstreeters",
+      "year": 1973,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 13,
+      "chartYear": 1973,
+      "deezerGenre": null,
+      "album": "Greatest Hits: The Spring Years",
+      "popularity": 158877,
+      "matchTitle": "Theme from Cleopatra Jones",
+      "matchArtist": "Joe Simon"
+    },
+    {
+      "title": "Thinking Of You",
+      "artist": "Loggins & Messina",
+      "year": 1973,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 13,
+      "chartYear": 1973,
+      "deezerGenre": null,
+      "album": "We Are Family (1995 Remaster)",
+      "popularity": 590214,
+      "matchTitle": "Thinking of You (1995 Remaster)",
+      "matchArtist": "Sister Sledge"
+    },
+    {
+      "title": "Hurts So Good",
+      "artist": "Millie Jackson",
+      "year": 1973,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 12,
+      "chartYear": 1973,
+      "deezerGenre": null,
+      "album": "Astrid S",
+      "popularity": 678899,
+      "matchTitle": "Hurts So Good",
+      "matchArtist": "Astrid S"
+    },
+    {
+      "title": "Whatever Gets You Thru The Night",
+      "artist": "John Lennon With The Plastic Ono Nuclear Band",
+      "year": 1974,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 15,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Walls And Bridges",
+      "popularity": 341334,
+      "matchTitle": "Whatever Gets You Thru The Night (Remastered 2010)",
+      "matchArtist": "John Lennon"
+    },
+    {
+      "title": "Best Of My Love",
+      "artist": "Eagles",
+      "year": 1974,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 19,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "The Best Of The Emotions: Best Of My Love",
+      "popularity": 645929,
+      "matchTitle": "Best of My Love",
+      "matchArtist": "The Emotions"
+    },
+    {
+      "title": "Junior's Farm/Sally G",
+      "artist": "Paul McCartney And Wings",
+      "year": 1974,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 17,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "All the Best!",
+      "popularity": null,
+      "matchTitle": "Junior's Farm",
+      "matchArtist": "Wings"
+    },
+    {
+      "title": "One Man Woman/One Woman Man",
+      "artist": "Paul Anka with Odia Coates",
+      "year": 1974,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 16,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Anka",
+      "popularity": 126448,
+      "matchTitle": "One Man Woman/One Woman Man",
+      "matchArtist": "Paul Anka"
+    },
+    {
+      "title": "Earache My Eye",
+      "artist": "Cheech & Chong feat. Alice Bowie",
+      "year": 1974,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 13,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Cheech and Chong's Animated Movie! (Musical Soundtrack Album)",
+      "popularity": 32571,
+      "matchTitle": "Earache My Eye",
+      "matchArtist": "Cheech & Chong"
+    },
+    {
+      "title": "Don't Call Us, We'll Call You",
+      "artist": "Sugarloaf/Jerry Corbetta",
+      "year": 1974,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 21,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Alive In America",
+      "popularity": 21934,
+      "matchTitle": "Don't Call Us, We'll Call You",
+      "matchArtist": "Sugarloaf"
+    },
+    {
+      "title": "Get Dancin'",
+      "artist": "Disco Tex & The Sex-O-Lettes feat. Sir Monti Rock III",
+      "year": 1974,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 15,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Disco Tex & The Sex-O-Lettes Review",
+      "popularity": 125344,
+      "matchTitle": "Get Dancin'",
+      "matchArtist": "Disco Tex & His Sex-O-Lettes"
+    },
+    {
+      "title": "Keep On Singing",
+      "artist": "Helen Reddy",
+      "year": 1974,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 13,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Love Song For Jeffrey",
+      "popularity": 18802,
+      "matchTitle": "Keep On Singing",
+      "matchArtist": "Helen Reddy"
+    },
+    {
+      "title": "Doo Doo Doo Doo Doo (heartbreaker)",
+      "artist": "The Rolling Stones",
+      "year": 1974,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 11,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Goats Head Soup (Remastered 2009)",
+      "popularity": 474178,
+      "matchTitle": "Doo Doo Doo Doo Doo (Heartbreaker)",
+      "matchArtist": "The Rolling Stones"
+    },
+    {
+      "title": "Dark Horse",
+      "artist": "George Harrison",
+      "year": 1974,
+      "genre": "folk",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 10,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Dark Horse",
+      "popularity": 170774,
+      "matchTitle": "Dark Horse",
+      "matchArtist": "George Harrison"
+    },
+    {
+      "title": "Rock N' Roll (I Gave You The Best Years Of My Life)",
+      "artist": "Mac Davis",
+      "year": 1974,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 11,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Stop And Smell The Roses",
+      "popularity": 91409,
+      "matchTitle": "Rock 'N Roll (I Gave You The Best Years Of My Life) (Bonus Track) (Album Version)",
+      "matchArtist": "Mac Davis"
+    },
+    {
+      "title": "Who Do You Think You Are",
+      "artist": "Bo Donaldson And The Heywoods",
+      "year": 1974,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 12,
+      "chartYear": 1974,
+      "deezerGenre": "Pop",
+      "album": "The Best Of The ABC Recordings",
+      "popularity": 70019,
+      "matchTitle": "Who Do You Think You Are",
+      "matchArtist": "Bo Donaldson & The Heywoods"
+    },
+    {
+      "title": "It's Only Rock 'N Roll (But I Like It)",
+      "artist": "The Rolling Stones",
+      "year": 1974,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 16,
+      "weeks": 10,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Made In The Shade (2005 Digital Remaster)",
+      "popularity": 156432,
+      "matchTitle": "It's Only Rock 'n' Roll (But I Like It) (2005 Digital Remaster)",
+      "matchArtist": "The Rolling Stones"
+    },
+    {
+      "title": "Save The Last Dance For Me",
+      "artist": "The DeFranco Family feat. Tony DeFranco",
+      "year": 1974,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 13,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Save The Last Dance For Me",
+      "popularity": 8933,
+      "matchTitle": "Save The Last Dance For Me",
+      "matchArtist": "The DeFranco Family"
+    },
+    {
+      "title": "Tell Me A Lie",
+      "artist": "Sami Jo",
+      "year": 1974,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 14,
+      "chartYear": 1974,
+      "deezerGenre": null,
+      "album": "Up All Night",
+      "popularity": 389775,
+      "matchTitle": "Tell Me a Lie",
+      "matchArtist": "One Direction"
+    },
+    {
+      "title": "December, 1963 (Oh, What a Night)",
+      "artist": "The 4 Seasons",
+      "year": 1975,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 27,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "70's Mood Boost",
+      "popularity": 194241,
+      "matchTitle": "December, 1963 (Oh What a Night!)",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "The Hustle",
+      "artist": "Van McCoy & The Soul City Symphony",
+      "year": 1975,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 19,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "The Hustle and the Best of Van McCoy",
+      "popularity": 615848,
+      "matchTitle": "The Hustle - Original Mix",
+      "matchArtist": "Van McCoy"
+    },
+    {
+      "title": "Love Machine (Part 1)",
+      "artist": "The Miracles",
+      "year": 1975,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 28,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "The 35th Anniversary Collection",
+      "popularity": 279402,
+      "matchTitle": "Love Machine (Pt. 1)",
+      "matchArtist": "The Miracles"
+    },
+    {
+      "title": "Who Loves You",
+      "artist": "The 4 Seasons",
+      "year": 1975,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 20,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "Four Seasons, Six Decades",
+      "popularity": 269642,
+      "matchTitle": "Who Loves You",
+      "matchArtist": "Frankie Valli & The Four Seasons"
+    },
+    {
+      "title": "I Don't Like To Sleep Alone",
+      "artist": "Paul Anka with Odia Coates",
+      "year": 1975,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 15,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "The Best Of The United Artists Years 1973-1977",
+      "popularity": 229740,
+      "matchTitle": "I Don't Like To Sleep Alone",
+      "matchArtist": "Paul Anka"
+    },
+    {
+      "title": "Brazil",
+      "artist": "The Ritchie Family",
+      "year": 1975,
+      "genre": "funk",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 18,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "CAPITALE DU CRIME RADIO, vol. 3 (Réédition)",
+      "popularity": 663417,
+      "matchTitle": "Brazil",
+      "matchArtist": "La Fouine"
+    },
+    {
+      "title": "L-O-V-E (Love)",
+      "artist": "Al Green",
+      "year": 1975,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 12,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "Call Me Irresponsible (Deluxe)",
+      "popularity": 658382,
+      "matchTitle": "L O V E",
+      "matchArtist": "Michael Bublé"
+    },
+    {
+      "title": "Bad Luck (Part 1)",
+      "artist": "Harold Melvin And The Blue Notes",
+      "year": 1975,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 17,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "The Best Of Harold Melvin & The Blue Notes",
+      "popularity": 22112,
+      "matchTitle": "Bad Luck (Part 1)",
+      "matchArtist": "Harold Melvin & The Blue Notes"
+    },
+    {
+      "title": "(I Believe) There's Nothing Stronger Than Our Love",
+      "artist": "Paul Anka/Odia Coates",
+      "year": 1975,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 13,
+      "chartYear": 1975,
+      "deezerGenre": "Pop",
+      "album": "The Best Of The United Artists Years 1973-1977",
+      "popularity": 109731,
+      "matchTitle": "(I Believe) There's Nothing Stronger Than Our Love",
+      "matchArtist": "Paul Anka"
+    },
+    {
+      "title": "Black Superman - \"Muhammad Ali\"",
+      "artist": "Johnny Wakelin & The Kinshasa Band",
+      "year": 1975,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 27,
+      "chartYear": 1975,
+      "deezerGenre": null,
+      "album": "Black Superman (Muhammad Ali)",
+      "popularity": 66279,
+      "matchTitle": "Black Superman (Muhammad Ali)",
+      "matchArtist": "Johnny Wakelin"
+    },
+    {
+      "title": "Disco Duck (Part I)",
+      "artist": "Rick Dees & His Cast Of Idiots",
+      "year": 1976,
+      "genre": "funk",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 25,
+      "chartYear": 1976,
+      "deezerGenre": null,
+      "album": "Disco Duck",
+      "popularity": null,
+      "matchTitle": "Disco Duck (Pt. 1 Vocal)",
+      "matchArtist": "Rick Dees And His Cast Of Idiots"
+    },
+    {
+      "title": "Happy Days",
+      "artist": "Pratt & McClain with Brother Love",
+      "year": 1976,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 14,
+      "chartYear": 1976,
+      "deezerGenre": null,
+      "album": "Pratt & McClain featuring \"Happy Days\"",
+      "popularity": 461731,
+      "matchTitle": "Happy Days (Theme from ''Happy Days'')",
+      "matchArtist": "Pratt & McClain"
+    },
+    {
+      "title": "Get Closer",
+      "artist": "Seals & Crofts (Featuring Carolyn Willis)",
+      "year": 1976,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 26,
+      "chartYear": 1976,
+      "deezerGenre": null,
+      "album": "Get Closer",
+      "popularity": 158572,
+      "matchTitle": "Get Closer",
+      "matchArtist": "Seals & Crofts"
+    },
+    {
+      "title": "Maybe I'm Amazed",
+      "artist": "Wings",
+      "year": 1977,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 13,
+      "chartYear": 1977,
+      "deezerGenre": null,
+      "album": "McCartney",
+      "popularity": 553589,
+      "matchTitle": "Maybe I’m Amazed (Remastered 2011)",
+      "matchArtist": "Paul McCartney"
+    },
+    {
+      "title": "Star Wars (Main Title)",
+      "artist": "London Symphony Orchestra",
+      "year": 1977,
+      "genre": "klassik",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 17,
+      "chartYear": 1977,
+      "deezerGenre": null,
+      "album": "Star Wars",
+      "popularity": 450930,
+      "matchTitle": "Star Wars Main Title",
+      "matchArtist": "The Original Movies Orchestra"
+    },
+    {
+      "title": "Long Time",
+      "artist": "Boston",
+      "year": 1977,
+      "genre": "punk",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 10,
+      "chartYear": 1977,
+      "deezerGenre": null,
+      "album": "Die Lit",
+      "popularity": 582703,
+      "matchTitle": "Long Time (Intro)",
+      "matchArtist": "Playboi Carti"
+    },
+    {
+      "title": "Ffun",
+      "artist": "ConFunkShun",
+      "year": 1977,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 13,
+      "chartYear": 1977,
+      "deezerGenre": null,
+      "album": "50 Top Funk Classics",
+      "popularity": 427355,
+      "matchTitle": "Ffun",
+      "matchArtist": "Con Funk Shun"
+    },
+    {
+      "title": "Promises",
+      "artist": "Eric Clapton And His Band",
+      "year": 1978,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 18,
+      "chartYear": 1978,
+      "deezerGenre": null,
+      "album": "Backless",
+      "popularity": 256888,
+      "matchTitle": "Promises",
+      "matchArtist": "Eric Clapton"
+    },
+    {
+      "title": "Soul Man",
+      "artist": "Blues Brothers",
+      "year": 1978,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 15,
+      "chartYear": 1978,
+      "deezerGenre": null,
+      "album": "TPH Production Perform The Blues Brothers",
+      "popularity": 239809,
+      "matchTitle": "Soul Man",
+      "matchArtist": "The Blues Brothers"
+    },
+    {
+      "title": "Oh! Darling",
+      "artist": "Robin Gibb",
+      "year": 1978,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 12,
+      "chartYear": 1978,
+      "deezerGenre": null,
+      "album": "Abbey Road (Remastered 2009)",
+      "popularity": 634955,
+      "matchTitle": "Oh! Darling (Remastered 2009)",
+      "matchArtist": "The Beatles"
+    },
+    {
+      "title": "(What A) Wonderful World",
+      "artist": "Art Garfunkel With James Taylor & Paul Simon",
+      "year": 1978,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 14,
+      "chartYear": 1978,
+      "deezerGenre": null,
+      "album": "Watermark",
+      "popularity": 177622,
+      "matchTitle": "(What A) Wonderful World",
+      "matchArtist": "Art Garfunkel"
+    },
+    {
+      "title": "Yes, I'm Ready",
+      "artist": "Teri DeSario With K.C.",
+      "year": 1979,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 23,
+      "chartYear": 1979,
+      "deezerGenre": null,
+      "album": "80's Drive - POP -",
+      "popularity": 288407,
+      "matchTitle": "Yes I'm Ready",
+      "matchArtist": "Teri DeSario"
+    },
+    {
+      "title": "Rainbow Connection",
+      "artist": "Kermit (Jim Henson)",
+      "year": 1979,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 17,
+      "chartYear": 1979,
+      "deezerGenre": null,
+      "album": "The Muppet Movie (Original Motion Picture Soundtrack)",
+      "popularity": 331225,
+      "matchTitle": "Rainbow Connection (From \"The Muppet Movie\"/Soundtrack Version)",
+      "matchArtist": "Kermit"
+    },
+    {
+      "title": "Another Brick In The Wall (Part II)",
+      "artist": "Pink Floyd",
+      "year": 1980,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 25,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "Celtic Pink Floyd",
+      "popularity": 196209,
+      "matchTitle": "Another Brick in the Wall (Part 2)",
+      "matchArtist": "Celtic Pink Floyd"
+    },
+    {
+      "title": "Coming Up (Live At Glasgow)",
+      "artist": "Paul McCartney And Wings",
+      "year": 1980,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 21,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "All the Best!",
+      "popularity": null,
+      "matchTitle": "Coming Up (Live In Glasgow)",
+      "matchArtist": "Paul McCartney"
+    },
+    {
+      "title": "Desire",
+      "artist": "Andy Gibb",
+      "year": 1980,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 15,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "Desire",
+      "popularity": 725304,
+      "matchTitle": "Desire",
+      "matchArtist": "Calvin Harris"
+    },
+    {
+      "title": "Never Knew Love Like This Before",
+      "artist": "Stephanie Mills",
+      "year": 1980,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 25,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "Never Knew Love Like This Before",
+      "popularity": 449366,
+      "matchTitle": "Never Knew Love Like This Before",
+      "matchArtist": "Quinze"
+    },
+    {
+      "title": "Tell It Like It Is",
+      "artist": "Heart",
+      "year": 1980,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 16,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "Tell It Like It Is - The Par Lo Years",
+      "popularity": 656973,
+      "matchTitle": "Tell It Like It Is",
+      "matchArtist": "Aaron Neville"
+    },
+    {
+      "title": "Dreaming",
+      "artist": "Cliff Richard",
+      "year": 1980,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 22,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "Dreaming",
+      "popularity": 646870,
+      "matchTitle": "Dreaming",
+      "matchArtist": "Marshmello"
+    },
+    {
+      "title": "Gimme Some Lovin'",
+      "artist": "Blues Brothers",
+      "year": 1980,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 14,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "The Blues Brothers Original Motion Picture Soundtrack",
+      "popularity": 521567,
+      "matchTitle": "Gimme Some Lovin'",
+      "matchArtist": "The Blues Brothers"
+    },
+    {
+      "title": "All Night Long",
+      "artist": "Joe Walsh",
+      "year": 1980,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 16,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "All Night Long",
+      "popularity": 688568,
+      "matchTitle": "All Night Long",
+      "matchArtist": "Kungs"
+    },
+    {
+      "title": "Heartbreak Hotel",
+      "artist": "The Jacksons",
+      "year": 1980,
+      "genre": "funk",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 16,
+      "chartYear": 1980,
+      "deezerGenre": null,
+      "album": "My Love Is Your Love",
+      "popularity": 609171,
+      "matchTitle": "Heartbreak Hotel (feat. Faith Evans & Kelly Price)",
+      "matchArtist": "Whitney Houston"
+    },
+    {
+      "title": "Medley",
+      "artist": "Stars On 45",
+      "year": 1981,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 21,
+      "chartYear": 1981,
+      "deezerGenre": null,
+      "album": "El Concierto",
+      "popularity": 385046,
+      "matchTitle": "Medley (Yo Que No Vivo Sin Ti / Culpable O No / Más Allá De Todo / Fría Como El Viento / Entrégate /Tengo Todo Excepto A Ti / La I (En Vivo)",
+      "matchArtist": "Luis Miguel"
+    },
+    {
+      "title": "I Can't Stand It",
+      "artist": "Eric Clapton And His Band",
+      "year": 1981,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 17,
+      "chartYear": 1981,
+      "deezerGenre": null,
+      "album": "Another Ticket",
+      "popularity": 174023,
+      "matchTitle": "I Can't Stand It",
+      "matchArtist": "Eric Clapton"
+    },
+    {
+      "title": "What Are We Doin' In Love",
+      "artist": "Dottie West with Kenny Rogers",
+      "year": 1981,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 20,
+      "chartYear": 1981,
+      "deezerGenre": null,
+      "album": "Wild West",
+      "popularity": 21445,
+      "matchTitle": "What Are We Doin' In Love!",
+      "matchArtist": "Dottie West"
+    },
+    {
+      "title": "The Breakup Song (They Don't Write 'Em)",
+      "artist": "Greg Kihn Band",
+      "year": 1981,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 23,
+      "chartYear": 1981,
+      "deezerGenre": null,
+      "album": "Kihn Solidation - The Best of Greg Kihn",
+      "popularity": 66190,
+      "matchTitle": "The Breakup Song (They Don’t Write ’Em)",
+      "matchArtist": "Greg Kihn"
+    },
+    {
+      "title": "Jack & Diane",
+      "artist": "John Cougar",
+      "year": 1982,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 22,
+      "chartYear": 1982,
+      "deezerGenre": null,
+      "album": "American Fool",
+      "popularity": 567164,
+      "matchTitle": "Jack & Diane",
+      "matchArtist": "John Mellencamp"
+    },
+    {
+      "title": "Hurts So Good",
+      "artist": "John Cougar",
+      "year": 1982,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 28,
+      "chartYear": 1982,
+      "deezerGenre": null,
+      "album": "Astrid S",
+      "popularity": 678899,
+      "matchTitle": "Hurts So Good",
+      "matchArtist": "Astrid S"
+    },
+    {
+      "title": "You And I",
+      "artist": "Eddie Rabbitt With Crystal Gayle",
+      "year": 1982,
+      "genre": "country",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 29,
+      "chartYear": 1982,
+      "deezerGenre": null,
+      "album": "Midnight Memories (Deluxe)",
+      "popularity": 672628,
+      "matchTitle": "You & I",
+      "matchArtist": "One Direction"
+    },
+    {
+      "title": "Don't Fight It",
+      "artist": "Kenny Loggins with Steve Perry",
+      "year": 1982,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 12,
+      "chartYear": 1982,
+      "deezerGenre": null,
+      "album": "High Adventure",
+      "popularity": 118798,
+      "matchTitle": "Don't Fight It",
+      "matchArtist": "Kenny Loggins"
+    },
+    {
+      "title": "The Look Of Love (Part One)",
+      "artist": "ABC",
+      "year": 1982,
+      "genre": "schlager",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 25,
+      "chartYear": 1982,
+      "deezerGenre": null,
+      "album": "Catch Me If You Can",
+      "popularity": 793676,
+      "matchTitle": "The Look Of Love",
+      "matchArtist": "Dusty Springfield"
+    },
+    {
+      "title": "Going To A Go-Go",
+      "artist": "The Rolling Stones",
+      "year": 1982,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 11,
+      "chartYear": 1982,
+      "deezerGenre": null,
+      "album": "Body By Jake: Motown Workout (BPM 128-192)",
+      "popularity": 461759,
+      "matchTitle": "Going To A Go-Go",
+      "matchArtist": "Smokey Robinson & The Miracles"
+    },
+    {
+      "title": "Islands In The Stream",
+      "artist": "Kenny Rogers Duet With Dolly Parton",
+      "year": 1983,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 26,
+      "chartYear": 1983,
+      "deezerGenre": null,
+      "album": "Greatest Hits",
+      "popularity": 438719,
+      "matchTitle": "Islands In the Stream",
+      "matchArtist": "Dolly Parton"
+    },
+    {
+      "title": "Jeopardy",
+      "artist": "Greg Kihn Band",
+      "year": 1983,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 22,
+      "chartYear": 1983,
+      "deezerGenre": null,
+      "album": "Kihnspiracy",
+      "popularity": 604957,
+      "matchTitle": "Jeopardy",
+      "matchArtist": "The Greg Kihn band"
+    },
+    {
+      "title": "Time (Clock Of The Heart)",
+      "artist": "Culture Club",
+      "year": 1983,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 18,
+      "chartYear": 1983,
+      "deezerGenre": null,
+      "album": "Spin Dazzle - The Best Of Boy George And Culture Club",
+      "popularity": 481510,
+      "matchTitle": "Time (Clock Of The Heart)",
+      "matchArtist": "Culture Club"
+    },
+    {
+      "title": "Electric Avenue",
+      "artist": "Eddy Grant",
+      "year": 1983,
+      "genre": "reggae",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 22,
+      "chartYear": 1983,
+      "deezerGenre": null,
+      "album": "Killer On The Rampage",
+      "popularity": 534198,
+      "matchTitle": "Electric Avenue",
+      "matchArtist": "Eddy Grant"
+    },
+    {
+      "title": "Careless Whisper",
+      "artist": "Wham! feat. George Michael",
+      "year": 1984,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 22,
+      "chartYear": 1984,
+      "deezerGenre": null,
+      "album": "The Final",
+      "popularity": 934777,
+      "matchTitle": "Careless Whisper",
+      "matchArtist": "George Michael"
+    },
+    {
+      "title": "Lover Boy",
+      "artist": "Billy Ocean",
+      "year": 1984,
+      "genre": "funk",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 21,
+      "chartYear": 1984,
+      "deezerGenre": null,
+      "album": "Even In The Quietest Moments... (Remastered 2026)",
+      "popularity": 525119,
+      "matchTitle": "Lover Boy",
+      "matchArtist": "Supertramp"
+    },
+    {
+      "title": "Lover Girl",
+      "artist": "Teena Marie",
+      "year": 1984,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 24,
+      "chartYear": 1984,
+      "deezerGenre": null,
+      "album": "Lover Girl",
+      "popularity": 707547,
+      "matchTitle": "Lover Girl",
+      "matchArtist": "Laufey"
+    },
+    {
+      "title": "Lights Out",
+      "artist": "Peter Wolf",
+      "year": 1984,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 14,
+      "chartYear": 1984,
+      "deezerGenre": null,
+      "album": "If",
+      "popularity": 488102,
+      "matchTitle": "Lights Out",
+      "matchArtist": "Mindless Self Indulgence"
+    },
+    {
+      "title": "That's What Friends Are For",
+      "artist": "Dionne & Friends feat. Elton John, Gladys Knight And Stevie Wonder",
+      "year": 1985,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 23,
+      "chartYear": 1985,
+      "deezerGenre": null,
+      "album": "Love Songs",
+      "popularity": 412019,
+      "matchTitle": "That's What Friends Are For (with Elton John, Gladys Knight & Stevie Wonder)",
+      "matchArtist": "Dionne Warwick"
+    },
+    {
+      "title": "Sidewalk Talk",
+      "artist": "Jellybean feat. Catherine Buchanan",
+      "year": 1985,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 18,
+      "chartYear": 1985,
+      "deezerGenre": null,
+      "album": "Lost Hits Of The 80's (All Original Artists & Versions)",
+      "popularity": 162285,
+      "matchTitle": "Sidewalk Talk",
+      "matchArtist": "Jellybean"
+    },
+    {
+      "title": "Live To Tell",
+      "artist": "Madonna",
+      "year": 1986,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 18,
+      "chartYear": 1986,
+      "deezerGenre": null,
+      "album": "Celebration (Deluxe Version)",
+      "popularity": null,
+      "matchTitle": "Live to Tell",
+      "matchArtist": "Madonna"
+    },
+    {
+      "title": "Glory Of Love (Theme From \"The Karate Kid Part II\")",
+      "artist": "Peter Cetera",
+      "year": 1986,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 21,
+      "chartYear": 1986,
+      "deezerGenre": null,
+      "album": "Solitude / Solitaire",
+      "popularity": null,
+      "matchTitle": "Glory of Love (Theme from \"the Karate Kid, Pt. II\")",
+      "matchArtist": "Peter Cetera"
+    },
+    {
+      "title": "All Cried Out",
+      "artist": "Lisa Lisa And Cult Jam With Full Force feat. Paul Anthony & Bow Legged Lou",
+      "year": 1986,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 26,
+      "chartYear": 1986,
+      "deezerGenre": null,
+      "album": "Super Hits",
+      "popularity": 210007,
+      "matchTitle": "All Cried Out (with Full Force)",
+      "matchArtist": "Lisa Lisa & Cult Jam"
+    },
+    {
+      "title": "War",
+      "artist": "Bruce Springsteen",
+      "year": 1986,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 12,
+      "chartYear": 1986,
+      "deezerGenre": null,
+      "album": "War And Peace",
+      "popularity": 649143,
+      "matchTitle": "War",
+      "matchArtist": "Edwin Starr"
+    },
+    {
+      "title": "Where Are You Now?",
+      "artist": "Jimmy Harnen With Synch",
+      "year": 1986,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 36,
+      "chartYear": 1986,
+      "deezerGenre": null,
+      "album": "Sunshine",
+      "popularity": 613187,
+      "matchTitle": "Where Are You Now?",
+      "matchArtist": "Jungle"
+    },
+    {
+      "title": "Talk To Me",
+      "artist": "Chico DeBarge",
+      "year": 1986,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 20,
+      "chartYear": 1986,
+      "deezerGenre": null,
+      "album": "Talk to Me (feat. Tyla, Nile Rodgers)",
+      "popularity": 705247,
+      "matchTitle": "Talk to Me (feat. Tyla, Nile Rodgers)",
+      "matchArtist": "Damiano David"
+    },
+    {
+      "title": "Take It Easy",
+      "artist": "Andy Taylor",
+      "year": 1986,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 17,
+      "chartYear": 1986,
+      "deezerGenre": null,
+      "album": "Take It Easy",
+      "popularity": 645147,
+      "matchTitle": "Take It Easy",
+      "matchArtist": "Pony Pony Run Run"
+    },
+    {
+      "title": "Shakedown (From \"Beverly Hills Cop II\")",
+      "artist": "Bob Seger",
+      "year": 1987,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 18,
+      "chartYear": 1987,
+      "deezerGenre": null,
+      "album": "Beverly Hills Cop II (The Motion Picture Soundtrack Album)",
+      "popularity": null,
+      "matchTitle": "Shakedown",
+      "matchArtist": "Bob Seger & The Silver Bullet Band"
+    },
+    {
+      "title": "I Want Your Sex (From \"Beverly Hills Cop II\")",
+      "artist": "George Michael",
+      "year": 1987,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 20,
+      "chartYear": 1987,
+      "deezerGenre": null,
+      "album": "Beverly Hills Cop II (The Motion Picture Soundtrack Album)",
+      "popularity": null,
+      "matchTitle": "I Want Your Sex",
+      "matchArtist": "George Michael"
+    },
+    {
+      "title": "Funkytown",
+      "artist": "Pseudo Echo",
+      "year": 1987,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 15,
+      "chartYear": 1987,
+      "deezerGenre": null,
+      "album": "Mouth To Mouth",
+      "popularity": 688004,
+      "matchTitle": "Funkytown",
+      "matchArtist": "Lipps Inc."
+    },
+    {
+      "title": "Can't We Try",
+      "artist": "Dan Hill (Duet With Vonda Shepard)",
+      "year": 1987,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 24,
+      "chartYear": 1987,
+      "deezerGenre": null,
+      "album": "Dan Hill (1987)",
+      "popularity": 325060,
+      "matchTitle": "Can't We Try",
+      "matchArtist": "Dan Hill"
+    },
+    {
+      "title": "Come As You Are",
+      "artist": "Peter Wolf",
+      "year": 1987,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 15,
+      "chartYear": 1987,
+      "deezerGenre": null,
+      "album": "Nevermind (30th Anniversary Super Deluxe)",
+      "popularity": 536264,
+      "matchTitle": "Come As You Are (Remastered 2021)",
+      "matchArtist": "Nirvana"
+    },
+    {
+      "title": "Wishing Well",
+      "artist": "Terence Trent D'Arby",
+      "year": 1988,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 25,
+      "chartYear": 1988,
+      "deezerGenre": null,
+      "album": "Introducing The Hardline According To Sananda Maitreya",
+      "popularity": 644323,
+      "matchTitle": "Wishing Well",
+      "matchArtist": "Sananda Maitreya"
+    },
+    {
+      "title": "I Don't Wanna Live Without Your Love",
+      "artist": "Chicago",
+      "year": 1988,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 21,
+      "chartYear": 1988,
+      "deezerGenre": null,
+      "album": "Love Songs",
+      "popularity": null,
+      "matchTitle": "I Don't Wanna Live Without Your Love (Remastered Version)",
+      "matchArtist": "Chicago"
+    },
+    {
+      "title": "1-2-3",
+      "artist": "Gloria Estefan & Miami Sound Machine",
+      "year": 1988,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 19,
+      "chartYear": 1988,
+      "deezerGenre": null,
+      "album": "Let It Loose",
+      "popularity": 165677,
+      "matchTitle": "1-2-3",
+      "matchArtist": "Gloria Estefan and Miami Sound Machine"
+    },
+    {
+      "title": "Sign Your Name",
+      "artist": "Terence Trent D'Arby",
+      "year": 1988,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 21,
+      "chartYear": 1988,
+      "deezerGenre": null,
+      "album": "Introducing The Hardline According To Sananda Maitreya",
+      "popularity": 684418,
+      "matchTitle": "Sign Your Name",
+      "matchArtist": "Sananda Maitreya"
+    },
+    {
+      "title": "Another Lover",
+      "artist": "Giant Steps",
+      "year": 1988,
+      "genre": "jazz",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 22,
+      "chartYear": 1988,
+      "deezerGenre": null,
+      "album": "Long Way Down (Deluxe)",
+      "popularity": 992716,
+      "matchTitle": "Another Love",
+      "matchArtist": "Tom Odell"
+    },
+    {
+      "title": "You Don't Know",
+      "artist": "Scarlett & Black",
+      "year": 1988,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 18,
+      "chartYear": 1988,
+      "deezerGenre": null,
+      "album": "You Don't Know Me",
+      "popularity": 823020,
+      "matchTitle": "You Don't Know Me",
+      "matchArtist": "Jax Jones"
+    },
+    {
+      "title": "Strange But True",
+      "artist": "Times Two",
+      "year": 1988,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 17,
+      "chartYear": 1988,
+      "deezerGenre": null,
+      "album": "The Hard Way",
+      "popularity": 390716,
+      "matchTitle": "Strange But True (Album Version)",
+      "matchArtist": "James Hunter"
+    },
+    {
+      "title": "Rock On (From \"Dream A Little Dream\")",
+      "artist": "Michael Damian",
+      "year": 1989,
+      "genre": "klassik",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 21,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "Rock On - Single",
+      "popularity": null,
+      "matchTitle": "Rock On",
+      "matchArtist": "Michael Damian"
+    },
+    {
+      "title": "Batdance (From \"Batman\")",
+      "artist": "Prince",
+      "year": 1989,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 18,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "Batman",
+      "popularity": null,
+      "matchTitle": "Batdance",
+      "matchArtist": "Prince"
+    },
+    {
+      "title": "How Am I Supposed To Live Without You",
+      "artist": "Michael Bolton",
+      "year": 1989,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 23,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "Soul Provider",
+      "popularity": null,
+      "matchTitle": "How Am I Supposed to Live Without You",
+      "matchArtist": "Michael Bolton"
+    },
+    {
+      "title": "Love Song",
+      "artist": "The Cure",
+      "year": 1989,
+      "genre": "indie",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 17,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "Little Voice",
+      "popularity": 701537,
+      "matchTitle": "Love Song",
+      "matchArtist": "Sara Bareilles"
+    },
+    {
+      "title": "Second Chance",
+      "artist": "Thirty Eight Special",
+      "year": 1989,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 21,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "The Very Best Of The A&M Years (1977-1988)",
+      "popularity": 421124,
+      "matchTitle": "Second Chance",
+      "matchArtist": "38 Special"
+    },
+    {
+      "title": "Bust A Move",
+      "artist": "Young M.C.",
+      "year": 1989,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 39,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "The Replacements (Music From The Motion Picture)",
+      "popularity": 455365,
+      "matchTitle": "Bust A Move",
+      "matchArtist": "Young MC"
+    },
+    {
+      "title": "C'mon And Get My Love",
+      "artist": "D-Mob Introducing Cathy Dennis",
+      "year": 1989,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 21,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "C'Mon And Get My Love (feat. Cathy Dennis)",
+      "popularity": 115284,
+      "matchTitle": "C'Mon and Get My Love (feat. Cathy Dennis) (Dancehall Mix)",
+      "matchArtist": "D-Mob"
+    },
+    {
+      "title": "Sincerely Yours",
+      "artist": "Sweet Sensation (With Romeo J.D.)",
+      "year": 1989,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 18,
+      "chartYear": 1989,
+      "deezerGenre": null,
+      "album": "Take It While It's Hot",
+      "popularity": 76240,
+      "matchTitle": "Sincerely Yours",
+      "matchArtist": "Sweet Sensation"
+    },
+    {
+      "title": "She Ain't Worth It",
+      "artist": "Glenn Medeiros feat. Bobby Brown",
+      "year": 1990,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 18,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "Glenn Medeiros",
+      "popularity": 144582,
+      "matchTitle": "She Ain't Worth It",
+      "matchArtist": "Glenn Medeiros"
+    },
+    {
+      "title": "(Can't Live Without Your) Love And Affection",
+      "artist": "Nelson",
+      "year": 1990,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 26,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "After the Rain (Remastered)",
+      "popularity": null,
+      "matchTitle": "(Can't Live Without Your) Love and Affection (Remastered 2017)",
+      "matchArtist": "Nelson"
+    },
+    {
+      "title": "Pray",
+      "artist": "M.C. Hammer",
+      "year": 1990,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 18,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "Under The Mistletoe (Deluxe Edition)",
+      "popularity": 488302,
+      "matchTitle": "Pray",
+      "matchArtist": "Justin Bieber"
+    },
+    {
+      "title": "Have You Seen Her",
+      "artist": "M.C. Hammer",
+      "year": 1990,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 20,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "Greatest Hits",
+      "popularity": 416480,
+      "matchTitle": "Have You Seen Her",
+      "matchArtist": "MC Hammer"
+    },
+    {
+      "title": "Tom's Diner",
+      "artist": "DNA feat. Suzanne Vega",
+      "year": 1990,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 21,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "Toms Diner",
+      "popularity": 182787,
+      "matchTitle": "Toms Diner",
+      "matchArtist": "DNA"
+    },
+    {
+      "title": "I'm Not In Love",
+      "artist": "Will To Power",
+      "year": 1990,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 18,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "The Original Soundtrack",
+      "popularity": 868985,
+      "matchTitle": "I'm Not In Love",
+      "matchArtist": "10cc"
+    },
+    {
+      "title": "U Can't Touch This",
+      "artist": "M.C. Hammer",
+      "year": 1990,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 17,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "Greatest Hits",
+      "popularity": 734953,
+      "matchTitle": "U Can't Touch This",
+      "matchArtist": "MC Hammer"
+    },
+    {
+      "title": "Notice Me",
+      "artist": "Nikki",
+      "year": 1990,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 15,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "SOS",
+      "popularity": 439797,
+      "matchTitle": "Notice Me",
+      "matchArtist": "SZA"
+    },
+    {
+      "title": "The Other Side",
+      "artist": "Aerosmith",
+      "year": 1990,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 15,
+      "chartYear": 1990,
+      "deezerGenre": null,
+      "album": "The Greatest Showman (Original Motion Picture Soundtrack)",
+      "popularity": 699154,
+      "matchTitle": "The Other Side",
+      "matchArtist": "Hugh Jackman"
+    },
+    {
+      "title": "Street Of Dreams",
+      "artist": "Nia Peeples",
+      "year": 1991,
+      "genre": "electronic",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 20,
+      "chartYear": 1991,
+      "deezerGenre": null,
+      "album": "Carnaval De Luz",
+      "popularity": 716095,
+      "matchTitle": "Street Of Dreams",
+      "matchArtist": "U2"
+    },
+    {
+      "title": "Written All Over Your Face",
+      "artist": "The Rude Boys",
+      "year": 1991,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 16,
+      "weeks": 18,
+      "chartYear": 1991,
+      "deezerGenre": null,
+      "album": "Faith In The Future",
+      "popularity": 415177,
+      "matchTitle": "Written All Over Your Face",
+      "matchArtist": "Louis Tomlinson"
+    },
+    {
+      "title": "Do You Want Me",
+      "artist": "Salt-N-Pepa",
+      "year": 1991,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 26,
+      "chartYear": 1991,
+      "deezerGenre": null,
+      "album": "Brain On the Side",
+      "popularity": 397716,
+      "matchTitle": "Do You Want Me",
+      "matchArtist": "Popof"
+    },
+    {
+      "title": "How To Dance",
+      "artist": "Bingo Boys feat. Princessa",
+      "year": 1991,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 14,
+      "chartYear": 1991,
+      "deezerGenre": null,
+      "album": "The Best Of Bingoboys",
+      "popularity": 182562,
+      "matchTitle": "How to Dance",
+      "matchArtist": "Bingo Boys"
+    },
+    {
+      "title": "Masterpiece",
+      "artist": "Atlantic Starr",
+      "year": 1992,
+      "genre": "funk",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 20,
+      "chartYear": 1992,
+      "deezerGenre": null,
+      "album": "Masterpiece",
+      "popularity": 606251,
+      "matchTitle": "Masterpiece",
+      "matchArtist": "Motionless In White"
+    },
+    {
+      "title": "The Best Things In Life Are Free",
+      "artist": "Luther Vandross And Janet Jackson With BBD And Ralph Tresvant",
+      "year": 1992,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 20,
+      "chartYear": 1992,
+      "deezerGenre": null,
+      "album": "The Best Things In Life Are Free",
+      "popularity": 163109,
+      "matchTitle": "The Best Things In Life Are Free (Classic 7\" With Rap)",
+      "matchArtist": "Janet Jackson"
+    },
+    {
+      "title": "If You Go Away",
+      "artist": "Nkotb",
+      "year": 1992,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 16,
+      "weeks": 13,
+      "chartYear": 1992,
+      "deezerGenre": null,
+      "album": "Rainbow",
+      "popularity": 450688,
+      "matchTitle": "If You Go Away",
+      "matchArtist": "Neil Diamond"
+    },
+    {
+      "title": "What Becomes Of The Brokenhearted",
+      "artist": "Paul Young",
+      "year": 1992,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 14,
+      "chartYear": 1992,
+      "deezerGenre": null,
+      "album": "The Motown Anthology",
+      "popularity": 419628,
+      "matchTitle": "What Becomes Of The Brokenhearted (Single Version)",
+      "matchArtist": "Jimmy Ruffin"
+    },
+    {
+      "title": "Can't Help Falling In Love (From \"Sliver\")",
+      "artist": "Ub40",
+      "year": 1993,
+      "genre": "reggae",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 29,
+      "chartYear": 1993,
+      "deezerGenre": null,
+      "album": "Elvis At The Movies",
+      "popularity": 796010,
+      "matchTitle": "Can't Help Falling In Love",
+      "matchArtist": "Elvis Presley"
+    },
+    {
+      "title": "Because The Night",
+      "artist": "10,000 Maniacs",
+      "year": 1993,
+      "genre": "indie",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 29,
+      "chartYear": 1993,
+      "deezerGenre": null,
+      "album": "Outside Society",
+      "popularity": 821210,
+      "matchTitle": "Because the Night",
+      "matchArtist": "Patti Smith"
+    },
+    {
+      "title": "Alright",
+      "artist": "Kris Kross feat. Supercat",
+      "year": 1993,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 19,
+      "chartYear": 1993,
+      "deezerGenre": null,
+      "album": "Da Bomb",
+      "popularity": 250290,
+      "matchTitle": "Alright (feat. Super Cat)",
+      "matchArtist": "Kris Kross"
+    },
+    {
+      "title": "Stay (I Missed You) (From \"Reality Bites\")",
+      "artist": "Lisa Loeb & Nine Stories",
+      "year": 1994,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 30,
+      "chartYear": 1994,
+      "deezerGenre": null,
+      "album": "Stay (I Missed You) - Single",
+      "popularity": null,
+      "matchTitle": "Stay (I Missed You)",
+      "matchArtist": "Lisa Loeb"
+    },
+    {
+      "title": "Here Comes The Hotstepper (From \"Ready To Wear\")",
+      "artist": "Ini Kamoze",
+      "year": 1994,
+      "genre": "reggae",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 30,
+      "chartYear": 1994,
+      "deezerGenre": null,
+      "album": "Here Comes the Hotstepper",
+      "popularity": null,
+      "matchTitle": "Here Comes the Hotstepper (Heartical Mix)",
+      "matchArtist": "Ini Kamoze"
+    },
+    {
+      "title": "Regulate (From \"Above The Rim\")",
+      "artist": "Warren G & Nate Dogg",
+      "year": 1994,
+      "genre": "rnb",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 20,
+      "chartYear": 1994,
+      "deezerGenre": null,
+      "album": "20 #1’s: Classic Hip Hop",
+      "popularity": null,
+      "matchTitle": "Regulate (feat. Nate Dogg)",
+      "matchArtist": "Warren G"
+    },
+    {
+      "title": "Sukiyaki",
+      "artist": "4PM",
+      "year": 1994,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 32,
+      "chartYear": 1994,
+      "deezerGenre": null,
+      "album": "Sukiyaki　",
+      "popularity": 403778,
+      "matchTitle": "Sukiyaki",
+      "matchArtist": "Kyu Sakamoto"
+    },
+    {
+      "title": "Turn The Beat Around (From \"The Specialist\")",
+      "artist": "Gloria Estefan",
+      "year": 1994,
+      "genre": "latin",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 25,
+      "chartYear": 1994,
+      "deezerGenre": null,
+      "album": "Never Gonna Let You Go (Expanded Edition)",
+      "popularity": 390178,
+      "matchTitle": "Turn the Beat Around (7\" Single Edit)",
+      "matchArtist": "Vicki Sue Robinson"
+    },
+    {
+      "title": "I Miss You",
+      "artist": "N2U",
+      "year": 1994,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 20,
+      "chartYear": 1994,
+      "deezerGenre": null,
+      "album": "Make Yourself",
+      "popularity": 391937,
+      "matchTitle": "I Miss You",
+      "matchArtist": "Incubus"
+    },
+    {
+      "title": "I'll Take You There (From \"Threesome\")",
+      "artist": "General Public",
+      "year": 1994,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 20,
+      "chartYear": 1994,
+      "deezerGenre": null,
+      "album": "Stax Profiles: The Staple Singers",
+      "popularity": 487138,
+      "matchTitle": "I'll Take You There",
+      "matchArtist": "The Staple Singers"
+    },
+    {
+      "title": "Gangsta's Paradise (From \"Dangerous Minds\")",
+      "artist": "Coolio feat. L.V.",
+      "year": 1995,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 38,
+      "chartYear": 1995,
+      "deezerGenre": null,
+      "album": "Hits from the Silver Screen",
+      "popularity": 71402,
+      "matchTitle": "Gangsta's Paradise (From \"Dangerous Minds\")",
+      "matchArtist": "Coolio"
+    },
+    {
+      "title": "I Hate U",
+      "artist": "Prince",
+      "year": 1995,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 10,
+      "chartYear": 1995,
+      "deezerGenre": null,
+      "album": "I Hate U",
+      "popularity": 429639,
+      "matchTitle": "I Hate U",
+      "matchArtist": "SZA"
+    },
+    {
+      "title": "If You Think You're Lonely Now",
+      "artist": "K-Ci Hailey",
+      "year": 1995,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 16,
+      "chartYear": 1995,
+      "deezerGenre": null,
+      "album": "The Poet",
+      "popularity": 489808,
+      "matchTitle": "If You Think You're Lonely Now",
+      "matchArtist": "Bobby Womack"
+    },
+    {
+      "title": "How Do U Want It/California Love",
+      "artist": "2Pac feat. K-Ci And JoJo",
+      "year": 1996,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 24,
+      "chartYear": 1996,
+      "deezerGenre": null,
+      "album": "All Eyez On Me",
+      "popularity": 654058,
+      "matchTitle": "How Do U Want It",
+      "matchArtist": "2Pac"
+    },
+    {
+      "title": "Get Money",
+      "artist": "Junior M.A.F.I.A. feat. The Notorious B.I.G.",
+      "year": 1996,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 20,
+      "chartYear": 1996,
+      "deezerGenre": null,
+      "album": "The Best of JUNIOR M.A.F.I.A.",
+      "popularity": 297661,
+      "matchTitle": "Get Money (Radio Edit)",
+      "matchArtist": "Junior M.A.F.I.A."
+    },
+    {
+      "title": "No Time",
+      "artist": "Lil' Kim feat. Puff Daddy",
+      "year": 1996,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 20,
+      "chartYear": 1996,
+      "deezerGenre": null,
+      "album": "Hard Core",
+      "popularity": 285512,
+      "matchTitle": "No Time",
+      "matchArtist": "Lil' Kim"
+    },
+    {
+      "title": "Po Pimp",
+      "artist": "Do Or Die (Featuring Twista)",
+      "year": 1996,
+      "genre": "metal",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 20,
+      "chartYear": 1996,
+      "deezerGenre": null,
+      "album": "Picture This",
+      "popularity": 256282,
+      "matchTitle": "Po Pimp",
+      "matchArtist": "Do or Die"
+    },
+    {
+      "title": "Can't Nobody Hold Me Down",
+      "artist": "Puff Daddy (Featuring Mase)",
+      "year": 1997,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 28,
+      "chartYear": 1997,
+      "deezerGenre": null,
+      "album": "No Way Out",
+      "popularity": 352542,
+      "matchTitle": "Can't Nobody Hold Me Down (feat. Mase)",
+      "matchArtist": "Diddy"
+    },
+    {
+      "title": "Candle In The Wind 1997/Something About The Way You Look Tonight",
+      "artist": "Elton John",
+      "year": 1997,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 42,
+      "chartYear": 1997,
+      "deezerGenre": null,
+      "album": "Candle In the Wind 1997 / Something About the Way You Look Tonight - Single",
+      "popularity": null,
+      "matchTitle": "Candle In the Wind (1997 Version)",
+      "matchArtist": "Elton John"
+    },
+    {
+      "title": "Been Around The World",
+      "artist": "Puff Daddy & The Family (Feat. The Notorious B.I.G. & Mase)",
+      "year": 1997,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 21,
+      "chartYear": 1997,
+      "deezerGenre": null,
+      "album": "No Way Out",
+      "popularity": 420309,
+      "matchTitle": "Been Around the World (feat. The Notorious B.I.G. & Mase)",
+      "matchArtist": "Diddy"
+    },
+    {
+      "title": "Invisible Man",
+      "artist": "98 Degrees",
+      "year": 1997,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 28,
+      "chartYear": 1997,
+      "deezerGenre": null,
+      "album": "Theory of a Deadman",
+      "popularity": 420509,
+      "matchTitle": "Invisible Man",
+      "matchArtist": "Theory Of A Deadman"
+    },
+    {
+      "title": "Big Daddy",
+      "artist": "Hev-D",
+      "year": 1997,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 19,
+      "chartYear": 1997,
+      "deezerGenre": null,
+      "album": "Big Daddy Jok",
+      "popularity": 828882,
+      "matchTitle": "Big Daddy Jok",
+      "matchArtist": "Jok'air"
+    },
+    {
+      "title": "More Than This",
+      "artist": "10,000 Maniacs",
+      "year": 1997,
+      "genre": "indie",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 18,
+      "chartYear": 1997,
+      "deezerGenre": null,
+      "album": "The Best Of Roxy Music",
+      "popularity": 738875,
+      "matchTitle": "More Than This",
+      "matchArtist": "Roxy Music"
+    },
+    {
+      "title": "Lately",
+      "artist": "Divine",
+      "year": 1998,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 27,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "Compilation 1.1",
+      "popularity": 604814,
+      "matchTitle": "Lately",
+      "matchArtist": "Celeste"
+    },
+    {
+      "title": "Because Of You",
+      "artist": "98 Degrees",
+      "year": 1998,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 20,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "Because Of You",
+      "popularity": 750017,
+      "matchTitle": "Because Of You",
+      "matchArtist": "Ne-Yo"
+    },
+    {
+      "title": "Come With Me",
+      "artist": "Puff Daddy feat. Jimmy Page",
+      "year": 1998,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 20,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "Come With Me (From \"Godzilla\")",
+      "popularity": 461279,
+      "matchTitle": "Come With Me (From \"Godzilla\")",
+      "matchArtist": "Big Movie Themes"
+    },
+    {
+      "title": "Trippin'",
+      "artist": "Total feat. Missy Elliott",
+      "year": 1998,
+      "genre": "punk",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 20,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "Kima, Keisha & Pam",
+      "popularity": 259698,
+      "matchTitle": "Trippin'",
+      "matchArtist": "Total"
+    },
+    {
+      "title": "(God Must Have Spent) A Little More Time On You",
+      "artist": "'N Sync",
+      "year": 1998,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 8,
+      "weeks": 22,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "'N Sync",
+      "popularity": 351279,
+      "matchTitle": "(God Must Have Spent) A Little More Time On You",
+      "matchArtist": "*NSYNC"
+    },
+    {
+      "title": "I Want You Back",
+      "artist": "'N Sync",
+      "year": 1998,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 24,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "'N Sync UK Version",
+      "popularity": 719606,
+      "matchTitle": "I Want You Back (Radio Edit)",
+      "matchArtist": "*NSYNC"
+    },
+    {
+      "title": "Victory",
+      "artist": "Puff Daddy & The Family feat. The Notorious B.I.G. & Busta Rh",
+      "year": 1998,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 20,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "No Way Out",
+      "popularity": 399455,
+      "matchTitle": "Victory (feat. The Notorious B.I.G. & Busta Rhymes)",
+      "matchArtist": "Diddy"
+    },
+    {
+      "title": "Gotta Be",
+      "artist": "Jagged Edge",
+      "year": 1998,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 16,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "PIV ADE Sampler '21 Pt 4",
+      "popularity": 370954,
+      "matchTitle": "Gotta Be",
+      "matchArtist": "Kellie Allen"
+    },
+    {
+      "title": "Love You Down",
+      "artist": "Inoj/Lathun",
+      "year": 1998,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 20,
+      "chartYear": 1998,
+      "deezerGenre": null,
+      "album": "KIARI",
+      "popularity": 417514,
+      "matchTitle": "Love You Down",
+      "matchArtist": "Offset"
+    },
+    {
+      "title": "Satisfy You",
+      "artist": "Puff Daddy feat. R. Kelly",
+      "year": 1999,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 20,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "R&B Hits",
+      "popularity": 413568,
+      "matchTitle": "Satisfy You (feat. R. Kelly)",
+      "matchArtist": "Diddy"
+    },
+    {
+      "title": "Who Dat",
+      "artist": "JT Money feat. Sole",
+      "year": 1999,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 20,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "Pimpin' On Wax",
+      "popularity": 317671,
+      "matchTitle": "Who Dat",
+      "matchArtist": "JT Money"
+    },
+    {
+      "title": "Hot Boyz",
+      "artist": "Missy \"Misdemeanor\" Elliott feat. NAS, EVE & Q-Tip",
+      "year": 1999,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 21,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "Da Real World",
+      "popularity": 436932,
+      "matchTitle": "Hot Boyz",
+      "matchArtist": "Missy Elliott"
+    },
+    {
+      "title": "The Hardest Thing",
+      "artist": "98 Degrees",
+      "year": 1999,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 24,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "The Mountain",
+      "popularity": 581456,
+      "matchTitle": "The Hardest Thing (feat. Tony Allen)",
+      "matchArtist": "Gorillaz"
+    },
+    {
+      "title": "Lost In You",
+      "artist": "Garth Brooks as Chris Gaines",
+      "year": 1999,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 10,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "Life Starts Now",
+      "popularity": 437616,
+      "matchTitle": "Lost in You",
+      "matchArtist": "Three Days Grace"
+    },
+    {
+      "title": "No Pigeons",
+      "artist": "Sporty Thievz feat. Mr. Woods",
+      "year": 1999,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 17,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "Street Cinema",
+      "popularity": 253688,
+      "matchTitle": "No Pigeons",
+      "matchArtist": "Sporty Thievz"
+    },
+    {
+      "title": "If You (Lovin' Me)",
+      "artist": "Silk",
+      "year": 1999,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 20,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "The Best of Silk",
+      "popularity": 99174,
+      "matchTitle": "If You (Lovin' Me)",
+      "matchArtist": "Silk"
+    },
+    {
+      "title": "Smile",
+      "artist": "Vitamin C feat. Lady Saw",
+      "year": 1999,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 14,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "Vitamin C",
+      "popularity": 119567,
+      "matchTitle": "Smile",
+      "matchArtist": "Vitamin C"
+    },
+    {
+      "title": "The Christmas Song (Chestnuts Roasting On An Open Fire)",
+      "artist": "Christina Aguilera",
+      "year": 1999,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 4,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "popularity": 902017,
+      "matchTitle": "The Christmas Song (Chestnuts Roasting on an Open Fire)",
+      "matchArtist": "Michael Bublé"
+    },
+    {
+      "title": "4, 5, 6",
+      "artist": "Sole feat. JT Money & Kandi",
+      "year": 1999,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 16,
+      "chartYear": 1999,
+      "deezerGenre": null,
+      "album": "Skin Deep",
+      "popularity": 151233,
+      "matchTitle": "4, 5, 6 (ExplicitVersion)",
+      "matchArtist": "Sole"
+    },
+    {
+      "title": "Give Me Just One Night (Una Noche)",
+      "artist": "98 Degrees",
+      "year": 2000,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 20,
+      "chartYear": 2000,
+      "deezerGenre": null,
+      "album": "Revelation",
+      "popularity": null,
+      "matchTitle": "Give Me Just One Night (Una Noche)",
+      "matchArtist": "98°"
+    },
+    {
+      "title": "Bye Bye Bye",
+      "artist": "'N Sync",
+      "year": 2000,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 23,
+      "chartYear": 2000,
+      "deezerGenre": null,
+      "album": "Greatest Hits",
+      "popularity": 430632,
+      "matchTitle": "Bye Bye Bye",
+      "matchArtist": "*NSYNC"
+    },
+    {
+      "title": "Bounce With Me",
+      "artist": "Lil Bow Wow feat. Xscape",
+      "year": 2000,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 20,
+      "chartYear": 2000,
+      "deezerGenre": null,
+      "album": "Bounce With Me",
+      "popularity": 26052,
+      "matchTitle": "Bounce With Me (feat. Lil Mo & R.O.C.) (Extended Remix)",
+      "matchArtist": "Bow Wow"
+    },
+    {
+      "title": "Faded",
+      "artist": "SoulDecision feat. Thrust",
+      "year": 2000,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 24,
+      "chartYear": 2000,
+      "deezerGenre": null,
+      "album": "No One Does It Better",
+      "popularity": 272285,
+      "matchTitle": "Faded",
+      "matchArtist": "SoulDecision"
+    },
+    {
+      "title": "Gone",
+      "artist": "'N Sync",
+      "year": 2001,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 24,
+      "chartYear": 2001,
+      "deezerGenre": null,
+      "album": "Gone",
+      "popularity": 445043,
+      "matchTitle": "Gone (Cover)",
+      "matchArtist": "Kate Bollinger"
+    },
+    {
+      "title": "Pop",
+      "artist": "'N Sync",
+      "year": 2001,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 15,
+      "chartYear": 2001,
+      "deezerGenre": null,
+      "album": "Pop n Olive",
+      "popularity": 377922,
+      "matchTitle": "pop n olive",
+      "matchArtist": "Samara Cyn"
+    },
+    {
+      "title": "Picture",
+      "artist": "Kid Rock feat. Sheryl Crow Or Allison Moorer",
+      "year": 2002,
+      "genre": "rock",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 34,
+      "chartYear": 2002,
+      "deezerGenre": null,
+      "album": "Cocky",
+      "popularity": 457296,
+      "matchTitle": "Picture (feat. Sheryl Crow)",
+      "matchArtist": "Kid Rock"
+    },
+    {
+      "title": "Girlfriend",
+      "artist": "'N Sync feat. Nelly",
+      "year": 2002,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 20,
+      "chartYear": 2002,
+      "deezerGenre": null,
+      "album": "Girlfriend EP",
+      "popularity": 755422,
+      "matchTitle": "Girlfriend",
+      "matchArtist": "Avril Lavigne"
+    },
+    {
+      "title": "Down 4 U",
+      "artist": "Irv Gotti Presents The Inc. feat. Ja Rule, Ashanti, Charli Baltimore & Vita",
+      "year": 2002,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 20,
+      "chartYear": 2002,
+      "deezerGenre": null,
+      "album": "Irv Gotti Presents... The Inc.",
+      "popularity": 396794,
+      "matchTitle": "Down 4 U",
+      "matchArtist": "Charli Baltimore"
+    },
+    {
+      "title": "Move B***h",
+      "artist": "Ludacris feat. Mystikal & Infamous 2.0",
+      "year": 2002,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 10,
+      "weeks": 23,
+      "chartYear": 2002,
+      "deezerGenre": null,
+      "album": "Word Of Mouf",
+      "popularity": 146264,
+      "matchTitle": "Move B***h",
+      "matchArtist": "Ludacris"
+    },
+    {
+      "title": "Hell Yeah",
+      "artist": "Ginuwine feat. Baby",
+      "year": 2003,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 17,
+      "weeks": 20,
+      "chartYear": 2003,
+      "deezerGenre": null,
+      "album": "Pony",
+      "popularity": 156163,
+      "matchTitle": "Hell Yeah (Radio Edit)",
+      "matchArtist": "Ginuwine"
+    },
+    {
+      "title": "Some Cut",
+      "artist": "Trillville feat. Cutty",
+      "year": 2004,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 25,
+      "chartYear": 2004,
+      "deezerGenre": null,
+      "album": "The King Of Crunk & BME Recordings Present: Welcome to Trillville USA",
+      "popularity": 368823,
+      "matchTitle": "Some Cut (feat. Cutty)",
+      "matchArtist": "Trillville"
+    },
+    {
+      "title": "Let Me Go",
+      "artist": "3 Doors Down",
+      "year": 2005,
+      "genre": "indie",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 31,
+      "chartYear": 2005,
+      "deezerGenre": null,
+      "album": "The Greatest Hits",
+      "popularity": 561469,
+      "matchTitle": "Let Me Go",
+      "matchArtist": "3 Doors Down"
+    },
+    {
+      "title": "Cater 2 U",
+      "artist": "Destiny's Child",
+      "year": 2005,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 24,
+      "chartYear": 2005,
+      "deezerGenre": null,
+      "album": "Destiny Fulfilled",
+      "popularity": 306035,
+      "matchTitle": "Cater 2 U",
+      "matchArtist": "Destiny's Child"
+    },
+    {
+      "title": "These Boots Are Made For Walkin'",
+      "artist": "Jessica Simpson",
+      "year": 2005,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 11,
+      "chartYear": 2005,
+      "deezerGenre": null,
+      "album": "The Dukes Of Hazzard (Music From The Motion Picture)",
+      "popularity": 198944,
+      "matchTitle": "These Boots Are Made for Walkin'",
+      "matchArtist": "Jessica Simpson"
+    },
+    {
+      "title": "Don't Lie",
+      "artist": "The Black Eyed Peas",
+      "year": 2005,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 20,
+      "chartYear": 2005,
+      "deezerGenre": null,
+      "album": "Monkey Business",
+      "popularity": 708385,
+      "matchTitle": "Don't Lie",
+      "matchArtist": "The Black Eyed Peas"
+    },
+    {
+      "title": "Girl Tonite",
+      "artist": "Twista feat. Trey Songz",
+      "year": 2005,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 20,
+      "chartYear": 2005,
+      "deezerGenre": null,
+      "album": "Girl Tonite (feat. Trey Songz)",
+      "popularity": 297129,
+      "matchTitle": "Girl Tonite (feat. Trey Songz)",
+      "matchArtist": "Twista"
+    },
+    {
+      "title": "Sugar (Gimme Some)",
+      "artist": "Trick Daddy feat. Ludacris, Lil' Kim & Cee-Lo",
+      "year": 2005,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 26,
+      "chartYear": 2005,
+      "deezerGenre": null,
+      "album": "Thug Matrimony: Married to the Streets",
+      "popularity": 64558,
+      "matchTitle": "Sugar (Gimme Some)",
+      "matchArtist": "Trick Daddy"
+    },
+    {
+      "title": "Errtime",
+      "artist": "Nelly feat. Jung Tru & King Jacob",
+      "year": 2005,
+      "genre": "rock",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 6,
+      "chartYear": 2005,
+      "deezerGenre": null,
+      "album": "AM I THE DRAMA? (The Snow Mix)",
+      "popularity": 360439,
+      "matchTitle": "ErrTime (feat. Jeezy & Latto)",
+      "matchArtist": "Cardi B"
+    },
+    {
+      "title": "Breaking Free",
+      "artist": "Zac Efron, Andrew Seeley & Vanessa Anne Hudgens",
+      "year": 2006,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 4,
+      "weeks": 11,
+      "chartYear": 2006,
+      "deezerGenre": null,
+      "album": "High School Musical",
+      "popularity": 663498,
+      "matchTitle": "Breaking Free",
+      "matchArtist": "Troy"
+    },
+    {
+      "title": "Do It To It",
+      "artist": "Cherish feat. Sean Paul Of The YoungBloodZ",
+      "year": 2006,
+      "genre": "folk",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 21,
+      "chartYear": 2006,
+      "deezerGenre": null,
+      "album": "Unappreciated",
+      "popularity": 625673,
+      "matchTitle": "Do It To It",
+      "matchArtist": "Cherish"
+    },
+    {
+      "title": "Get'cha Head In The Game",
+      "artist": "Andrew Seeley",
+      "year": 2006,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 5,
+      "chartYear": 2006,
+      "deezerGenre": null,
+      "album": "High School Musical",
+      "popularity": 547322,
+      "matchTitle": "Get'cha Head In The Game",
+      "matchArtist": "Troy"
+    },
+    {
+      "title": "Call On Me",
+      "artist": "Janet & Nelly",
+      "year": 2006,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 25,
+      "weeks": 18,
+      "chartYear": 2006,
+      "deezerGenre": null,
+      "album": "20 Y.O.",
+      "popularity": 613875,
+      "matchTitle": "Call On Me",
+      "matchArtist": "Janet Jackson"
+    },
+    {
+      "title": "I'll Stand By You",
+      "artist": "Carrie Underwood",
+      "year": 2007,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 6,
+      "weeks": 5,
+      "chartYear": 2007,
+      "deezerGenre": null,
+      "album": "Last of the Independents",
+      "popularity": 840707,
+      "matchTitle": "I'll Stand by You",
+      "matchArtist": "Pretenders"
+    },
+    {
+      "title": "I'm A Flirt",
+      "artist": "R. Kelly Or Bow Wow (Featuring T.I. & T-Pain)",
+      "year": 2007,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 20,
+      "chartYear": 2007,
+      "deezerGenre": null,
+      "album": "The Price Of Fame",
+      "popularity": 439601,
+      "matchTitle": "I'm A Flirt",
+      "matchArtist": "Bow Wow"
+    },
+    {
+      "title": "You Give Love A Bad Name",
+      "artist": "Blake Lewis",
+      "year": 2007,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 4,
+      "chartYear": 2007,
+      "deezerGenre": null,
+      "album": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+      "popularity": 853028,
+      "matchTitle": "You Give Love A Bad Name",
+      "matchArtist": "Bon Jovi"
+    },
+    {
+      "title": "Baby Don't Go",
+      "artist": "Fabolous feat. Jermaine Dupri",
+      "year": 2007,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 20,
+      "chartYear": 2007,
+      "deezerGenre": null,
+      "album": "From Nothin' To Somethin' (Bonus Track Version)",
+      "popularity": 320321,
+      "matchTitle": "Baby Don't Go",
+      "matchArtist": "Fabolous"
+    },
+    {
+      "title": "Live Your Life",
+      "artist": "T.I. feat. Rihanna",
+      "year": 2008,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 28,
+      "chartYear": 2008,
+      "deezerGenre": null,
+      "album": "Paper Trail",
+      "popularity": null,
+      "matchTitle": "Live Your Life (feat. Rihanna)",
+      "matchArtist": "T.I."
+    },
+    {
+      "title": "Bust It Baby Part 2",
+      "artist": "Plies feat. Ne-Yo",
+      "year": 2008,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 7,
+      "weeks": 22,
+      "chartYear": 2008,
+      "deezerGenre": null,
+      "album": "Ultra Dance 10",
+      "popularity": 31847,
+      "matchTitle": "Bust It Baby Part 2",
+      "matchArtist": "Plies"
+    },
+    {
+      "title": "Dream Big",
+      "artist": "David Cook",
+      "year": 2008,
+      "genre": "indie",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 2,
+      "chartYear": 2008,
+      "deezerGenre": null,
+      "album": "Dream big",
+      "popularity": 470973,
+      "matchTitle": "Dream big",
+      "matchArtist": "STOSLIV"
+    },
+    {
+      "title": "All Summer Long",
+      "artist": "Hit Masters",
+      "year": 2008,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 5,
+      "chartYear": 2008,
+      "deezerGenre": null,
+      "album": "Rock n Roll Jesus",
+      "popularity": 657150,
+      "matchTitle": "All Summer Long",
+      "matchArtist": "Kid Rock"
+    },
+    {
+      "title": "I Still Haven't Found What I'm Looking For",
+      "artist": "David Cook",
+      "year": 2008,
+      "genre": "indie",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 2,
+      "chartYear": 2008,
+      "deezerGenre": null,
+      "album": "Sing 2 (Original Motion Picture Soundtrack)",
+      "popularity": 631523,
+      "matchTitle": "I Still Haven’t Found What I’m Looking For (From Sing 2)",
+      "matchArtist": "Scarlett Johansson"
+    },
+    {
+      "title": "One More Drink",
+      "artist": "Ludacris Co-Starring T-Pain",
+      "year": 2008,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 18,
+      "chartYear": 2008,
+      "deezerGenre": null,
+      "album": "Theater Of The Mind (Expanded Edition)",
+      "popularity": 326453,
+      "matchTitle": "One More Drink",
+      "matchArtist": "Ludacris"
+    },
+    {
+      "title": "Sexy Chick",
+      "artist": "David Guetta feat. Akon",
+      "year": 2009,
+      "genre": "electronic",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 40,
+      "chartYear": 2009,
+      "deezerGenre": null,
+      "album": "Sexy Chick",
+      "popularity": 630321,
+      "matchTitle": "Sexy Chick",
+      "matchArtist": "SP3CTRUM"
+    },
+    {
+      "title": "Prom Queen",
+      "artist": "Lil Wayne feat. Shanell AKA SNL",
+      "year": 2009,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 15,
+      "weeks": 11,
+      "chartYear": 2009,
+      "deezerGenre": null,
+      "album": "Prom Queen",
+      "popularity": 161906,
+      "matchTitle": "Prom Queen",
+      "matchArtist": "Lil Wayne"
+    },
+    {
+      "title": "Mad World",
+      "artist": "Adam Lambert",
+      "year": 2009,
+      "genre": "rnb",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 19,
+      "weeks": 3,
+      "chartYear": 2009,
+      "deezerGenre": null,
+      "album": "Trading Snakeoil for Wolftickets",
+      "popularity": 671559,
+      "matchTitle": "Mad World",
+      "matchArtist": "Gary Jules"
+    },
+    {
+      "title": "Send It On",
+      "artist": "Disney's Friends For Change",
+      "year": 2009,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 20,
+      "weeks": 5,
+      "chartYear": 2009,
+      "deezerGenre": null,
+      "album": "Voodoo",
+      "popularity": 469324,
+      "matchTitle": "Send It On",
+      "matchArtist": "D'Angelo"
+    },
+    {
+      "title": "Home Sweet Home",
+      "artist": "Carrie Underwood",
+      "year": 2009,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 3,
+      "chartYear": 2009,
+      "deezerGenre": null,
+      "album": "The Dream",
+      "popularity": 640388,
+      "matchTitle": "Home Sweet Home",
+      "matchArtist": "The Favors"
+    },
+    {
+      "title": "We Are The World 25: For Haiti",
+      "artist": "Artists For Haiti",
+      "year": 2010,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 5,
+      "chartYear": 2010,
+      "deezerGenre": null,
+      "album": "We Are The World",
+      "popularity": 831412,
+      "matchTitle": "We Are The World",
+      "matchArtist": "U.S.A. for Africa"
+    },
+    {
+      "title": "Hallelujah",
+      "artist": "Justin Timberlake & Matt Morris feat. Charlie Sexton",
+      "year": 2010,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 13,
+      "weeks": 3,
+      "chartYear": 2010,
+      "deezerGenre": null,
+      "album": "Hallelujah",
+      "popularity": 980148,
+      "matchTitle": "Hallelujah",
+      "matchArtist": "Pentatonix"
+    },
+    {
+      "title": "Dirty Dancer",
+      "artist": "Enrique Iglesias With Usher feat. Lil Wayne",
+      "year": 2011,
+      "genre": "latin",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 12,
+      "chartYear": 2011,
+      "deezerGenre": null,
+      "album": "Euphoria",
+      "popularity": 462754,
+      "matchTitle": "Dirty Dancer",
+      "matchArtist": "Enrique Iglesias"
+    },
+    {
+      "title": "Loyal",
+      "artist": "Chris Brown feat. Lil Wayne & French Montana Or Too $hort Or Tyga",
+      "year": 2014,
+      "genre": "folk",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 9,
+      "weeks": 36,
+      "chartYear": 2014,
+      "deezerGenre": null,
+      "album": "X (Expanded Edition)",
+      "popularity": 724109,
+      "matchTitle": "Loyal (feat. Lil Wayne & Tyga)",
+      "matchArtist": "Chris Brown"
+    },
+    {
+      "title": "I Don't F**k With You",
+      "artist": "Big Sean feat. E-40",
+      "year": 2014,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 11,
+      "weeks": 29,
+      "chartYear": 2014,
+      "deezerGenre": null,
+      "album": "Dark Sky Paradise (Deluxe)",
+      "popularity": 211281,
+      "matchTitle": "I Don't F**k With You",
+      "matchArtist": "Big Sean"
+    },
+    {
+      "title": "Tuesday",
+      "artist": "I LOVE MAKONNEN feat. Drake",
+      "year": 2014,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 22,
+      "chartYear": 2014,
+      "deezerGenre": null,
+      "album": "Tuesday (feat. Drake)",
+      "popularity": 583518,
+      "matchTitle": "Tuesday (feat. Drake)",
+      "matchArtist": "ILoveMakonnen"
+    },
+    {
+      "title": "Praying",
+      "artist": "Kesha",
+      "year": 2017,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 21,
+      "chartYear": 2017,
+      "deezerGenre": null,
+      "album": "Rainbow",
+      "popularity": 569676,
+      "matchTitle": "Praying",
+      "matchArtist": "Ke$ha"
+    },
+    {
+      "title": "(There's No Place Like) Home For The Holidays (1959)",
+      "artist": "Perry Como With Mitchell Ayers And His Orchestra",
+      "year": 2018,
+      "genre": "pop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 22,
+      "weeks": 17,
+      "chartYear": 2018,
+      "deezerGenre": null,
+      "album": "A Perry Como Christmas",
+      "popularity": 960822,
+      "matchTitle": "(There's No Place Like) Home for the Holidays (1959 Version)",
+      "matchArtist": "Perry Como"
+    },
+    {
+      "title": "Baby",
+      "artist": "Lil Baby & DaBaby",
+      "year": 2019,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 21,
+      "chartYear": 2019,
+      "deezerGenre": null,
+      "album": "Baby",
+      "popularity": 580218,
+      "matchTitle": "Baby",
+      "matchArtist": "Quality Control"
+    },
+    {
+      "title": "Chicago Freestyle",
+      "artist": "Drake feat. Giveon",
+      "year": 2020,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 14,
+      "weeks": 12,
+      "chartYear": 2020,
+      "deezerGenre": null,
+      "album": "Chicago Freestyle",
+      "popularity": 366066,
+      "matchTitle": "Chicago Freestyle",
+      "matchArtist": "PLÜM"
+    },
+    {
+      "title": "my.life",
+      "artist": "J. Cole, 21 Savage & Morray",
+      "year": 2021,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 2,
+      "weeks": 14,
+      "chartYear": 2021,
+      "deezerGenre": null,
+      "album": "52nd Street",
+      "popularity": 695280,
+      "matchTitle": "My Life",
+      "matchArtist": "Billy Joel"
+    },
+    {
+      "title": "amari",
+      "artist": "J. Cole",
+      "year": 2021,
+      "genre": "hiphop",
+      "group": false,
+      "tags": [
+        "chart"
+      ],
+      "peak": 5,
+      "weeks": 3,
+      "chartYear": 2021,
+      "deezerGenre": null,
+      "album": "Colores",
+      "popularity": 674610,
+      "matchTitle": "Amarillo",
+      "matchArtist": "J. Balvin"
+    },
+    {
+      "title": "Beat Box",
+      "artist": "SpotemGottem feat. Pooh Shiesty Or DaBaby",
+      "year": 2021,
+      "genre": "hiphop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 23,
+      "chartYear": 2021,
+      "deezerGenre": null,
+      "album": "Beat Box (Freestyle)",
+      "popularity": 54899,
+      "matchTitle": "Beat Box (Freestyle)",
+      "matchArtist": "SpotemGottem"
+    },
+    {
+      "title": "Solid",
+      "artist": "Young Thug & Gunna feat. Drake",
+      "year": 2021,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 12,
+      "weeks": 7,
+      "chartYear": 2021,
+      "deezerGenre": null,
+      "album": "Slime Language 2",
+      "popularity": 584223,
+      "matchTitle": "Solid (feat. Drake)",
+      "matchArtist": "Young Stoner Life"
+    },
+    {
+      "title": "Ski",
+      "artist": "Young Thug & Gunna",
+      "year": 2021,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 18,
+      "weeks": 15,
+      "chartYear": 2021,
+      "deezerGenre": null,
+      "album": "Slime Language 2",
+      "popularity": 465752,
+      "matchTitle": "Ski",
+      "matchArtist": "Young Stoner Life"
+    },
+    {
+      "title": "Waves",
+      "artist": "Luke Bryan",
+      "year": 2021,
+      "genre": "country",
+      "group": false,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 24,
+      "weeks": 17,
+      "chartYear": 2021,
+      "deezerGenre": null,
+      "album": "Waves (Robin Schulz Radio Edit)",
+      "popularity": 824479,
+      "matchTitle": "Waves (Robin Schulz Radio Edit)",
+      "matchArtist": "Mr. Probz"
+    },
+    {
+      "title": "We Don't Talk About Bruno",
+      "artist": "Carolina Gaitan, Mauro Castillo, Adassa, Rhenzy Feliz, Diane Guerrero, Stephanie Beatriz & Encanto Cast",
+      "year": 2022,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 20,
+      "chartYear": 2022,
+      "deezerGenre": null,
+      "album": "Encanto (Original Motion Picture Soundtrack)",
+      "popularity": 727914,
+      "matchTitle": "We Don't Talk About Bruno",
+      "matchArtist": "Carolina Gaitán - La Gaita"
+    },
+    {
+      "title": "Carnival",
+      "artist": "¥$: Kanye West & Ty Dolla $ign feat. Rich The Kid & Playboi Carti",
+      "year": 2024,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 4,
+      "chartYear": 2024,
+      "deezerGenre": null,
+      "album": "VULTURES 1",
+      "popularity": 729220,
+      "matchTitle": "CARNIVAL",
+      "matchArtist": "¥$"
+    },
+    {
+      "title": "Carnival",
+      "artist": "¥$: Ye & Ty Dolla $ign feat. Rich The Kid & Playboi Carti",
+      "year": 2024,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 1,
+      "weeks": 19,
+      "chartYear": 2024,
+      "deezerGenre": null,
+      "album": "VULTURES 1",
+      "popularity": 729220,
+      "matchTitle": "CARNIVAL",
+      "matchArtist": "¥$"
+    },
+    {
+      "title": "APT.",
+      "artist": "ROSE & Bruno Mars",
+      "year": 2024,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "chart"
+      ],
+      "peak": 3,
+      "weeks": 45,
+      "chartYear": 2024,
+      "deezerGenre": null,
+      "album": "APT.",
+      "popularity": 961145,
+      "matchTitle": "APT.",
+      "matchArtist": "ROSÉ"
+    },
+    {
+      "title": "Facts",
+      "artist": "Tom MacDonald X Ben Shapiro",
+      "year": 2024,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 16,
+      "weeks": 1,
+      "chartYear": 2024,
+      "deezerGenre": null,
+      "album": "The Life Of Pablo",
+      "popularity": 385281,
+      "matchTitle": "Facts (Charlie Heat Version)",
+      "matchArtist": "Kanye West"
+    },
+    {
+      "title": "Fuk Sumn",
+      "artist": "¥$: Kanye West & Ty Dolla $ign",
+      "year": 2024,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 4,
+      "chartYear": 2024,
+      "deezerGenre": null,
+      "album": "VULTURES 1",
+      "popularity": 543206,
+      "matchTitle": "FUK SUMN",
+      "matchArtist": "¥$"
+    },
+    {
+      "title": "Fuk Sumn",
+      "artist": "¥$: Ye & Ty Dolla $ign",
+      "year": 2024,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 23,
+      "weeks": 5,
+      "chartYear": 2024,
+      "deezerGenre": null,
+      "album": "VULTURES 1",
+      "popularity": 543206,
+      "matchTitle": "FUK SUMN",
+      "matchArtist": "¥$"
+    },
+    {
+      "title": "Takedown",
+      "artist": "HUNTR/X: EJAE, Audrey Nuna & REI AMI",
+      "year": 2025,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 20,
+      "chartYear": 2025,
+      "deezerGenre": null,
+      "album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+      "popularity": 767280,
+      "matchTitle": "Takedown",
+      "matchArtist": "HUNTR/X"
+    },
+    {
+      "title": "Father",
+      "artist": "Ye & Travis Scott",
+      "year": 2026,
+      "genre": "pop",
+      "group": true,
+      "tags": [
+        "billboard"
+      ],
+      "peak": 21,
+      "weeks": 7,
+      "chartYear": 2026,
+      "deezerGenre": null,
+      "album": "BULLY",
+      "popularity": 543886,
+      "matchTitle": "FATHER (feat. Travis Scott)",
+      "matchArtist": "Kanye West"
+    }
+  ]
+}

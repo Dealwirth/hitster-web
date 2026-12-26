@@ -1,7 +1,7 @@
 # HITSTER Web – Karten-Erweiterung
 
 **Die kostenlose, werbefreie Karten-Erweiterung für Hitster – direkt im Browser.**
-4.860 Songs · 30-Sekunden-Clips · echte Hitster-QR-Codes · Spotify-Playlists · eigene Kategorien · Online-Bingo · PWA · Karten zum Ausdrucken.
+12.000+ Songs · die Top-100-Chart-Hits seit 1958 · 1.500+ Alltime Classics · 30-Sekunden-Clips · echte Hitster-QR-Codes · Spotify-Playlists · eigene Kategorien · Online-Bingo · PWA · Karten zum Ausdrucken.
 Kein Login, keine Werbung, kein externes Tracking. Open Source (MIT).
 
 ![HITSTER Web – Kartenvorderseite](docs/screenshot-front.png)
@@ -18,7 +18,7 @@ Kein Login, keine Werbung, kein externes Tracking. Open Source (MIT).
 - **Freies Spiel:** Zufällige Karte ziehen, 30-Sekunden-Clip hören, Jahr raten, umdrehen.
 - **Karte bedienen:** Tippen/Klick dreht die Karte um, ohne die Musik zu stoppen. Wischen (oder `N`) zieht die nächste Karte und startet den Clip automatisch. Nur Play und Scan bleiben als Buttons.
 - **Karten scannen:** **echten Hitster-QR-Code scannen** – kein Jahr eintippen. Die App erkennt Kartenset und das aufgedruckte Jahr, zieht aber ein **anderes Lied aus demselben Jahr** und spielt dessen Clip. Das Jahr bleibt vor dem Umdrehen unsichtbar.
-- **Versionen:** Große Auswahl statt nur ein Genre – **Guilty Pleasures**, **Party & Dance**, **Rock & Metal**, **Deutsch**, **One-Hit-Wonder**, **Oldies**, **90s Party**, **Love & Heartbreak**, **Film & Musical**, **Summer Hits**, **Charts & Neu** und **Bangers**. Jede Version lässt sich mit Musikrichtung und Jahrzehnt weiter eingrenzen.
+- **Versionen:** Große Auswahl statt nur ein Genre – **Alltime Classics** (die größten Songs, die jeder kennt, quer durch alle Jahrzehnte und Richtungen), **Guilty Pleasures**, **Party & Dance**, **Rock & Metal**, **Deutsch**, **One-Hit-Wonder**, **Oldies**, **90s Party**, **Love & Heartbreak**, **Film & Musical**, **Summer Hits**, **Charts & Neu** und **Bangers**. Jede Version lässt sich mit Musikrichtung und Jahrzehnt weiter eingrenzen.
 - **Kartenset wählen:** Original, Bingo, 100 % Deutsch, Rock, Schlager, Hip-Hop usw.
   Der QR-Code enthält Region, Set-Kürzel und Kartennummer (z. B. `de/aaaa0019/00052`); das Set wird automatisch erkannt.
 - **QR-Scanner:** Kamera oder Foto auf die Rückseite halten – erkennt echte
@@ -32,8 +32,8 @@ Kein Login, keine Werbung, kein externes Tracking. Open Source (MIT).
 - **Hitster-Optik:** Vorderseite neutral (kein Jahr, kein Genre, kein Titel), Rückseite
   mit großem Erscheinungsjahr, Songtitel, Interpret, Solo/Band-Icon und allen
   passenden Musik-/Bingo-Kategorien. Keine Bingo-Antworten, keine Werbung, keine Ablenkung.
-- **Bekannte Songs:** 300 zusätzliche Chart-Hits aus iTunes-Charts, 63 kuratierte
-  Klassiker, **181 neue Rock-/Metal-Songs** aus dem Songseeker-Rock-Deck und
+- **Bekannte Songs:** jedes Billboard-Chart-Archiv bis Platz 25 (8.400+ Songs seit 1958, ≈ 84 % aller Top-25-Hits),
+  **1.500+ Alltime Classics**, 181 Rock-/Metal-Songs aus dem Songseeker-Deck und
   **36 Oldie-Ergänzungen**, damit jedes Jahr ab 1950 mindestens zehn Lieder hat.
 - **Druckbogen:** 9 Karten pro A4-Seite, **kompakt 54 × 84 mm** oder klassisch
   **59 × 91 mm**, Vorder- und Rückseite, duplexfähig (lange Kante spiegeln).
@@ -51,7 +51,7 @@ Kein Login, keine Werbung, kein externes Tracking. Open Source (MIT).
   Verbindung direkt zwischen den Geräten (WebRTC/PeerJS),
   gleicher Browser zusätzlich per BroadcastChannel. Bei blockiertem Autoplay
   erscheint ein großer „Ton aktivieren“-Button.
-- **Datenbank:** Alle 4.860 Songs mit Jahr, Genre, Kategorien, Beliebtheit,
+- **Datenbank:** Alle Songs mit Jahr, Genre, Kategorien, Beliebtheit,
   Spotify-/Deezer-/iTunes-IDs und Versionen als JSON herunterladen (`/api/database`).
 - **PWA:** Installierbar, offlinefähige Shell, Manifest, Icons, Service Worker.
 - **Filter:** 8 Jahrzehnte, **21 Musikrichtungen mit Live-Trefferzahlen**, Bekanntheit
@@ -133,7 +133,7 @@ Interpret/Band, Jahrzehnt, ±3 Jahre. Kein Login, keine Werbung.
 - `/api/database` – komplette Song-/Kategorie-Datenbank als JSON-Download
 - `/api/qr?text=…` – QR-Code für Online-Einladungen (SVG)
 - `/api/playlist?url=…` – Spotify-Playlist → **alle** Karten mit Jahr, Vorschau und Cover
-- **Daten:** `data/songs.source.tsv` (Quelle) → `data/catalog.json` (4.860 Songs, 1950–2026), ergänzt um Chart-Hits, kuratierte Klassiker, Songseeker-Rock/Metal, Oldie- sowie Soundtrack-/One-Hit-Ergänzungen.
+- **Daten:** `data/songs.source.tsv` (Quelle) → `data/catalog.json` (1950–2026). Aufgebaut aus dem Billboard-Chart-Archiv (Top-25-Hits seit 1958, `npm run import:billboard`), kuratierten Genre- und Jahrzehnt-Listen in `data/curated/` (`npm run import:curated`), Songseeker-Rock/Metal, Oldie- sowie Soundtrack-/One-Hit-Ergänzungen. `npm run build:genres` taggt Genres über Wikidata, `npm run tag:catalog` vergibt Chart-, Klassiker- und Deutsch-Markierungen.
 - **Echte Kartendaten:** `public/hitster-cards.json` mit **51.208 Karten aus 18 Decks** (Titel, Interpret, Jahr, Solo/Band, Spotify-/YouTube-Link) aus [Songseeker](https://github.com/andygruber/songseeker-hitster-playlists) (MIT). Import: `npm run import:cards`. Die Kartenmetadaten dienen nur zur Jahres-/Set-Erkennung; gespielt wird ein anderes Lied aus demselben Jahr.
 - **Statische Version:** `docs/` ist ein GitHub-Pages-Build. Sie nutzt `catalog.json`,
   `hitster-db.json`, `hitster-cards.json`, vorgenerierte QR-Codes und iTunes-Vorschauen direkt im Browser.
@@ -150,7 +150,7 @@ Interpret/Band, Jahrzehnt, ±3 Jahre. Kein Login, keine Werbung.
 - Die exakte Karten-Datenbank (`hitster-cards.json`) ist **~2,0 MB roh / ~420 KB gzip**
   und wird nur beim ersten Scan geladen.
 - `/api/catalog` ist **1 Tag** cachebar, versionierte CSS/JS-Dateien **1 Jahr**
-  (`immutable`), Asset-Version `4.12.0`.
+  (`immutable`), Asset-Version `4.14.0`.
 - Audio-Quellen werden **parallel** (Deezer/iTunes) aufgelöst, Timeouts 8–15 s.
 - Cache-Hits brauchen keinen Verzeichnis-Scan.
 - `scripts/serve-watchdog.sh` startet den Node-Prozess nach einem Absturz neu.
@@ -184,7 +184,19 @@ npm run test:small     # 320-px-Viewport
 npm run test:audio     # echte Audio-Clips
 npm run screenshots    # docs/screenshot-*.png
 npm run add:years      # fehlende Jahre mit kuratierten Oldies auffüllen
+
+# Katalog erweitern (Reihenfolge zählt)
+npm run import:billboard   # Billboard-Chart-Archiv (Top-25-Hits seit 1958)
+npm run import:curated     # data/curated/*.tsv: Genres + Jahrzehnt-Klassiker
+npm run build:genres       # Genres über Wikidata für alle Interpreten
+npm run tag:catalog        # Tags: chart, classics, german, movie, onehit
+npm run build:catalog      # data/catalog.json neu bauen
+npm run build:database     # data/hitster-database.json + Versionen
 ```
+Die Song-Recherche nutzt Deezer (primär) und iTunes (Fallback) und schreibt einen
+Fortschritts-Cache in `data/.cache/`; ein Abbruch setzt beim nächsten Lauf dort fort.
+`npm run seed:cache` (siehe `scripts/seed-resolved-cache.js`) füllt den Cache aus einem
+vorhandenen `catalog.json`, damit ein Neuaufbau ohne Netzzugriff funktioniert.
 
 ### GitHub-Pages-Build
 
@@ -206,7 +218,7 @@ Logs: `server.log`. Für Dauerbetrieb eignen sich auch systemd, PM2 oder Docker.
 
 ## Daten & Lizenz
 
-- 4.860 Songs, 1950–2026, 21 Genres, 300 Chart-Hits, 63 kuratierte Klassiker, 181 Rock-/Metal-Ergänzungen, 36 Oldie-Ergänzungen für die Jahre 1950–1955 und 159 Soundtrack-/One-Hit-Erweiterungen. Jede Version hat mindestens 500 Karten; kleine Genres werden mit bekannten passenden Songs aufgefüllt.
+- Songs 1950–2026, 21 Genres, 8 Jahrzehnte: Billboard-Chart-Hits (Peak ≤ 25 seit 1958), kuratierte Genre-Listen (Jazz, Ska, Reggae, NDW, Schlager, Deutschpop, Deutschrap, Klassik, Film, Latin) und kuratierte Jahrzehnt-Klassiker. Jedes Genre hat mindestens 49 Lieder (NDW; alle anderen 75+), jede Version mindestens 500 Karten und wird mit stilistisch passenden Songs aufgefüllt.
 - Song-Clips sind offizielle 30-Sekunden-Vorschauen von Deezer, Spotify bzw. iTunes.
 - Jahres-Auflösung: kuratierter Katalog, sonst MusicBrainz-Erstveröffentlichung, sonst iTunes/Spotify.
 - Echte Kartendaten: `public/hitster-db.json` (176 Spieldatenbanken, Karten → Spotify-ID + Gruppe/Solo) und `public/hitster-cards.json` (5.192 Karten mit exakten Songdaten).
