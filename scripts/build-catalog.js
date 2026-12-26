@@ -381,11 +381,19 @@ async function main() {
   await Promise.all(Array.from({ length: 5 }, worker));
   fs.writeFileSync(CACHE, JSON.stringify(cache));
 
+  const previous = new Map();
+  try {
+    for (const song of JSON.parse(fs.readFileSync(OUT, 'utf8')).songs) {
+      previous.set(`${song.title}|${song.artist}`, song);
+    }
+  } catch { /* first build */ }
+
   const out = [];
   let i = 0;
   for (const s of songs) {
     const r = cache[`${s.title}|${s.artist}`];
     if (!r) continue;
+    const prev = previous.get(`${s.title}|${s.artist}`);
     out.push({
       id: `s${String(++i).padStart(4, '0')}`,
       title: s.title,
@@ -394,7 +402,7 @@ async function main() {
       genre: s.genre,
       group: s.group,
       tags: s.tags,
-      spotifyId: r.spotifyId || null,
+      spotifyId: r.spotifyId || findSpotifyId(spotify, s) || null,
       deezerId: r.deezerId || null,
       itunesId: r.itunesId || null,
       art: r.art || null,
@@ -403,6 +411,9 @@ async function main() {
       album: r.album || null,
       source: r.source,
       matchScore: r.score,
+      popularity: r.popularity ?? prev?.popularity ?? null,
+      popularitySource: r.popularity ? 'deezer-rank' : prev?.popularitySource ?? null,
+      groupSource: prev?.groupSource ?? 'heuristic',
     });
   }
 

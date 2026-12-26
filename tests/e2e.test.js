@@ -66,7 +66,7 @@ await step('cards are clean: no Bingo answers or Anfänger/Experten clutter', as
 
 await step('front card hides title, year, genre and group until flip', async () => {
   assert.ok((await page.evaluate(() => window.HITSTER.state.current.genre)).length > 1);
-  assert.match(await page.locator('#frontNumber').innerText(), /^KARTE #\d{4}$/i);
+  assert.match(await page.locator('#frontNumber').innerText(), /^KARTE #\d{4,5}$/i);
   assert.match(await page.locator('.card-question').innerText(), /Song/i);
   assert.equal(await page.locator('#frontGroupIcon').count(), 0);
   assert.equal(await page.locator('#frontYearBadge').count(), 0);
@@ -337,19 +337,22 @@ await step('QR payload parser accepts cards, years, Spotify links and bare ids',
 await step('Spotify scan draws a different song from the same year', async () => {
   const result = await page.evaluate(async () => {
     const scanned = '5DNmWyeY9sildeeHnmIImG';
+    const scannedId = window.HITSTER.state.songs.find((s) => s.spotifyId === scanned)?.id;
     await window.HITSTER.handleScan({ spotifyId: scanned });
     return {
       mode: window.HITSTER.state.mode,
       year: window.HITSTER.state.extensionYear,
       current: window.HITSTER.state.current,
+      scannedId,
       seen: [...window.HITSTER.state.roundSeen],
     };
   });
   assert.equal(result.mode, 'extension');
   assert.equal(result.year, 1951);
   assert.equal(result.current.year, 1951);
-  assert.notEqual(result.current.id, 's0002');
-  assert.ok(result.seen.includes('s0002'), 'scanned song should be excluded from the round');
+  assert.ok(result.scannedId, 'scanned song must exist in the catalogue');
+  assert.notEqual(result.current.id, result.scannedId);
+  assert.ok(result.seen.includes(result.scannedId), 'scanned song should be excluded from the round');
 });
 
 await step('card deep link opens the exact card', async () => {

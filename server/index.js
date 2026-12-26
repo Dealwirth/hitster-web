@@ -1119,7 +1119,7 @@ api.get('/genres', (_req, res) => {
 api.get('/random', (req, res) => {
   const exclude = String(req.query.exclude || '')
     .split(',')
-    .filter((x) => /^s\d{4}$/.test(x))
+    .filter((x) => /^s\d{4,5}$/.test(x))
     .slice(0, 300);
   const filters = {
     genre: req.query.genre,

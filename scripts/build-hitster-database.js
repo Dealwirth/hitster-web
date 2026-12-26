@@ -23,10 +23,18 @@ const fame = (song) => (song.tags?.includes('chart') ? 5_000_000 : 0) + (Number(
 const matchesVersion = (song, id) => {
   const version = VERSIONS[id];
   if (!version || id === 'all') return true;
-  if (version.genres?.length && !genresOf(song).some((genre) => version.genres.includes(genre))) return false;
-  if (version.decades?.length && !version.decades.includes(decadeKey(song.year))) return false;
-  if (version.tags?.length && !version.tags.some((tag) => song.tags?.includes(tag))) return false;
-  return true;
+  const criteria = Boolean(version.genres?.length || version.decades?.length || version.tags?.length);
+  if (!criteria) return true;
+  const genreHit = Boolean(version.genres?.length) && genresOf(song).some((genre) => version.genres.includes(genre));
+  const decadeHit = Boolean(version.decades?.length) && version.decades.includes(decadeKey(song.year));
+  const tagHit = Boolean(version.tags?.length) && version.tags.some((tag) => song.tags?.includes(tag));
+  return genreHit || decadeHit || tagHit;
+};
+
+const padMatch = (song, pad) => {
+  const genreHit = Boolean(pad?.genres?.length) && genresOf(song).some((genre) => pad.genres.includes(genre));
+  const decadeHit = Boolean(pad?.decades?.length) && pad.decades.includes(decadeKey(song.year));
+  return genreHit || decadeHit;
 };
 
 const years = [...new Set(catalog.songs.map((song) => song.year))].sort((a, b) => a - b);
@@ -58,6 +66,7 @@ for (const id of Object.keys(VERSIONS)) {
     if (id === 'deutsch') add(songs.filter((song) => germanArtists.has(norm(song.artist))).sort((a, b) => b.fame - a.fame));
     if (id === 'movie') add(songs.filter((song) => /soundtrack|original motion|motion picture|musical|disney|score/i.test(song.album || '')).sort((a, b) => b.fame - a.fame));
     if (id === 'onehit') add(songs.filter((song) => artistCounts.get(norm(song.artist)) === 1).sort((a, b) => b.fame - a.fame));
+    add(songs.filter((song) => padMatch(song, VERSIONS[id].pad)).sort((a, b) => b.fame - a.fame));
     add(songs.filter((song) => !chosen.has(song.id)).sort((a, b) => b.fame - a.fame));
   }
   versionPools.set(id, new Set(chosen.keys()));

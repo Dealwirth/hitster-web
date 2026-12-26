@@ -8,7 +8,10 @@ const ROOT = path.resolve(__dirname, '..');
 const PUBLIC = path.join(ROOT, 'public');
 const OUT = process.env.PUBLIC_OUT ? path.resolve(ROOT, process.env.PUBLIC_OUT) : path.join(ROOT, 'docs');
 const BASE = (process.env.PUBLIC_BASE || 'https://dealwirth.github.io/hitster-web').replace(/\/$/, '');
-const API_BASE = (process.env.PUBLIC_API_BASE || 'https://work-1-biuhsvnutpptympz.prod-runtime.all-hands.dev').replace(/\/$/, '');
+// Empty by default: the published site runs fully standalone (catalogue, QR scan,
+// iTunes audio, print). Set PUBLIC_API_BASE to point it at a running server for
+// playlist mode and server-generated invite QR codes.
+const API_BASE = (process.env.PUBLIC_API_BASE ?? '').replace(/\/$/, '');
 
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/catalog.json'), 'utf8'));
 const songs = catalog.songs.map(({ id, title, artist, year, genre, group, tags, spotifyId, itunesId, deezerId, popularity, art, source, album, duration, isrc }) => ({
@@ -43,10 +46,11 @@ for (const name of ['manifest.webmanifest', 'sw.js', 'hitster-db.json', 'hitster
 let html = fs.readFileSync(path.join(PUBLIC, 'index.html'), 'utf8');
 html = html
   .replace('<html lang="de">', '<html lang="de" data-static="true">')
-  .replace('<meta name="hitster-api" content="" />', `<meta name="hitster-api" content="${API_BASE}" />`)
+  .replace('<meta name="hitster-api" content="" />', API_BASE ? `<meta name="hitster-api" content="${API_BASE}" />` : '')
   .replaceAll('href="/styles.css', 'href="styles.css')
   .replaceAll('src="/vendor/jsqr.js', 'src="vendor/jsqr.js')
   .replaceAll('src="/vendor/peerjs.min.js', 'src="vendor/peerjs.min.js')
+  .replaceAll('src="/vendor/qrcode-generator.js', 'src="vendor/qrcode-generator.js')
   .replaceAll('src="/app.js', 'src="app.js')
   .replaceAll('src="/online.js', 'src="online.js')
   .replace('class="brand" href="/"', 'class="brand" href="./"');

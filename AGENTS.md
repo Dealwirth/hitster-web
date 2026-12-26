@@ -3,9 +3,10 @@
 ## What this is
 Unofficial, ad-free, login-free HITSTER-style music party game and card expansion.
 Node/Express backend + vanilla JS/CSS frontend. No frontend build step.
-4,860 curated songs (1950–2026), 21 genres, 8 decades, 300 chart hits + 63 curated classics + 181 Songseeker rock/metal songs + 36 oldie fillers + 159 soundtrack/one-hit pool cards. Every year 1950–2026 has at least 10 songs.
-Modes: **Online-Bingo** (primary, host-authoritative PeerJS/BroadcastChannel room), **Freies Spiel** (classic), **Versionen** (13 broad presets such as Guilty Pleasures, Party & Dance, Rock & Metal) and **Playlist** (Spotify playlist, all tracks). The app opens on the mode landing page by default; `?play=1` starts free play directly and `?online` opens the Bingo lobby. Online Bingo follows the official game 1:1: every player has a 5×5 color card with each of five categories exactly five times, all players vote version + song familiarity + difficulty (Einsteiger Seite A / Expert Seite B), the host spins a category, the clip plays synchronized, and a correct answer lets the player mark a matching-color cell. The host configures answer time and mark time; all players answered -> immediate reveal, all pending marks done -> automatic next round, and the mark window ends with five blinks plus a random valid cell. Two-digit years expand contextually (84 -> 1984, 06 -> 2006). There is no fixed round limit: play continues until a full row/column/diagonal; then the room votes whether to continue until the next Bingo. Song pools are classified as known / mixed / unknown; Bingo defaults to known and can be changed in setup. Bingo versions: Party & Dance, Rock & Metal, Deutsch, Guilty Pleasures, One-Hit-Wonder, Oldies, 90s Party, Love & Heartbreak, Film & Musical, Summer Hits, Charts & Neu, Bangers. Real Hitster QR scans remain available from every mode; they use the card year but draw a different song from that year. The card front is deliberately neutral (no year, title, genre, group or QR);
-the back shows the large release year, title, artist, solo/band icon and all matching music/Bingo category chips. Current version: **4.12.0**. The classic card is flipped by tapping it; swiping (or `N`) draws and auto-plays the next card; the old next/flip buttons are removed. A familiarity filter (Alle/Bekannt/Gemixt/Unbekannt) is URL-synced in free play and versions. Online Bingo uses a five-color spinning wheel with a central disco ball; every Bingo card has each category exactly five times, at most twice per row/column, and a randomized layout. Every version preset exposes at least 500 cards.
+12,091 songs (1950–2026), 21 genres, 8 decades, 8,472 Billboard chart entries (4,717 top-12 `chart` hits + 3,755 `billboard` entries down to peak 25, ≈84 % of all 10,122 top-25 chart songs since 1958) + 1,579 curated/derived `classics` + 181 Songseeker rock/metal songs + 36 oldie fillers + 200 soundtrack/one-hit pool cards. Every year 1950–2026 has at least 10 songs, every genre at least 49 (NDW), every other genre 75+.
+Song ids are `s` + at least 4 digits (`s0001`…`s12091`); deep links and scan parsing accept 4–5 digits.
+Modes: **Online-Bingo** (primary, host-authoritative PeerJS/BroadcastChannel room), **Freies Spiel** (classic), **Versionen** (13 themed presets — Alltime Classics, Guilty Pleasures, Party & Dance, Rock & Metal, … — plus "Alle Hits") and **Playlist** (Spotify playlist, all tracks). The app opens on the mode landing page by default; `?play=1` starts free play directly and `?online` opens the Bingo lobby. Online Bingo follows the official game 1:1: every player has a 5×5 color card with each of five categories exactly five times, all players vote version + song familiarity + difficulty (Einsteiger Seite A / Expert Seite B), the host spins a category, the clip plays synchronized, and a correct answer lets the player mark a matching-color cell. The host configures answer time and mark time; all players answered -> immediate reveal, all pending marks done -> automatic next round, and the mark window ends with five blinks plus a random valid cell. Two-digit years expand contextually (84 -> 1984, 06 -> 2006). There is no fixed round limit: play continues until a full row/column/diagonal; then the room votes whether to continue until the next Bingo. Song pools are classified as known / mixed / unknown; Bingo defaults to known and can be changed in setup. Bingo versions: Alltime Classics (1.579 famous songs across every decade and genre), Party & Dance, Rock & Metal, Deutsch, Guilty Pleasures, One-Hit-Wonder, Oldies, 90s Party, Love & Heartbreak, Film & Musical, Summer Hits, Charts & Neu, Bangers. Real Hitster QR scans remain available from every mode; they use the card year but draw a different song from that year. The card front is deliberately neutral (no year, title, genre, group or QR);
+the back shows the large release year, title, artist, solo/band icon and all matching music/Bingo category chips. Current version: **4.14.0**. The classic card is flipped by tapping it; swiping (or `N`) draws and auto-plays the next card; the old next/flip buttons are removed. A familiarity filter (Alle/Bekannt/Gemixt/Unbekannt) is URL-synced in free play and versions. Online Bingo uses a five-color spinning wheel with a central disco ball; every Bingo card has each category exactly five times, at most twice per row/column, and a randomized layout. Every version preset exposes at least 500 cards.
 A fixed vinyl player shows cover, progress, pause/replay and hides the title until flip. Local analytics aggregate versions, genres, modes, decades, scans and actions in `localStorage`; they are never uploaded.
 Own playlists can be saved as local categories. Genre, decade, version and familiarity chips filter the catalog and are URL-synced.
 
@@ -16,7 +17,7 @@ Own playlists can be saved as local categories. Genre, decade, version and famil
   or `CHROMIUM_PATH`.
 - `npm run test:v4` – blind scan, deck selection, full playlist, own categories,
   PWA and print; needs Chromium and network for Spotify/MusicBrainz.
-- `npm run test:v5` – all 51,208 official cards, 4,860-song catalog, genre chips,
+- `npm run test:v5` – all 51,208 official cards, full catalog, genre chips,
   card/SKU deep links (different same-year song), new audio and the full 664-track playlist.
 - `npm run test:online` – landing page, version pools, database route, playlist
   browser cache, online bingo host/player, QR and audio; server on 12000.
@@ -27,12 +28,28 @@ Own playlists can be saved as local categories. Genre, decade, version and famil
 - `npm run test:small` – 320 px overflow/card/flip check; server on 12000.
 - `npm run screenshots` – write `docs/screenshot-*.png`.
 - `npm run build:static` – build `docs/` for GitHub Pages (catalog, `hitster-db.json`,
-  `hitster-database.json`, `hitster-cards.json`, 4,860 QR SVGs, `online.js`, PWA).
+  `hitster-database.json`, `hitster-cards.json`, one QR SVG per song, `online.js`, PWA).
   Set `PUBLIC_API_BASE` for playlist/Spotify resolution and online QR.
 - `npm run build:database` – `data/hitster-database.json` with all songs, categories,
   version/year coverage and download metadata.
 - `npm run build:catalog` – `data/songs.source.tsv` → `data/catalog.json`.
 - `npm run build:charts` – add current iTunes chart hits to `data/catalog.json`.
+- `npm run import:billboard` – Billboard Hot 100 archive (`data/.cache-billboard-raw.json`,
+  top 100 since 1958-08-04) → resolve via Deezer/iTunes → append to `songs.source.tsv`.
+  `--max-peak=N` (default 12) sets the chart cutoff; `--workers=N` parallel lookups;
+  progress cache `data/.cache/billboard-import.json` resumes after an abort;
+  `--retry-missing` retries the cached misses through `resolveDeezerLoose`
+  (cleaned artist/title variants, e.g. "The 4 Seasons" → "Frankie Valli & The Four Seasons").
+- `npm run import:curated` – hand-written `data/curated/*.tsv` (`year|artist|title|genre`)
+  for genres the charts never deliver (jazz, ska, reggae, NDW, Schlager, Deutschrap,
+  Klassik, Film, Latin) and `classics-*.tsv` for Alltime Classics.
+- `npm run build:genres` – Wikidata `P136` genre per artist → `data/artist-genres.json`
+  (`unknown` bucket removed; used as the genre source for imported songs).
+- `npm run tag:catalog` – recomputes cross-cutting tags in the source TSV: `chart`
+  (Billboard peak ≤ 12), `billboard` (peak 13–25), `german` (German-language genres plus
+  a curated list of German-language rock/punk/metal acts), `classics` (curated list).
+- `npm run seed:cache` – fills `data/.cache/resolved.json` from an existing
+  `data/catalog.json` so a rebuild works without network access.
 - `npm run import:cards` – Songseeker CSVs → `public/hitster-cards.json`.
 - `npm run add:rock` – add missing Songseeker Rock/Metal songs to the catalog.
 - `npm run add:years` – fill years below ten songs with curated oldies and iTunes/Deezer previews.
@@ -70,7 +87,14 @@ Own playlists can be saved as local categories. Genre, decade, version and famil
 
 ## Data format
 `data/songs.source.tsv` lines: `year|genre|G/S|artist|title|tags`
-- `G` group/duo/feature, `S` solo; tags comma-separated (`onehit`, `cover`).
+- `G` group/duo/feature, `S` solo; tags comma-separated (`chart`, `billboard`,
+  `classics`, `german`, `onehit`, `movie`, `cover`, `curated`).
+- `chart`/`billboard` are mutually exclusive: peak ≤ 12 vs. 13–25. Familiarity filters,
+  `fame` ranking and Bingo's "known" pool trust `chart`, so never tag a deep chart
+  entry as `chart`.
+- Rebuild order after changing sources: `import:billboard`/`import:curated` →
+  `build:genres` → `tag:catalog` → `build:catalog` → `build:database`. Skipping
+  `tag:catalog` leaves imported rows tagged `chart` from the importer default.
 - Genres: pop, rock, indie, electronic, hiphop, rnb, funk, metal, punk, country,
   folk, jazz, schlager, deutschpop, deutschrap, latin, reggae, film, klassik,
   ndw, ska.
@@ -102,7 +126,11 @@ Own playlists can be saved as local categories. Genre, decade, version and famil
 - The Spotify dataset's `year` is often a reissue year; do NOT use it to correct
   catalog years. Use curated years; anchors are tested. For unknown scans use
   MusicBrainz `first-release-date` before Spotify releaseDate.
-- `npm test` excludes E2E.
+- `npm test` excludes E2E. `tests/online.test.js` and `tests/v5.test.js` derive the
+  chip/version counts from `/api/genres` and `/api/database` — keep new presets/genres
+  data-driven instead of hardcoding numbers.
+- `tests/v5.test.js`'s 664-track Spotify playlist step needs live Spotify scraping and
+  MusicBrainz; it fails in restricted networks (`fetch failed`) without affecting play.
 - CSP allows remote `https:` images/media for Spotify/Deezer covers and previews;
   `frame-src https://open.spotify.com`; no inline scripts.
 - `/api/catalog` cached 1 day; versioned assets 1 year. `publicSong` exposes

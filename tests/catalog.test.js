@@ -17,7 +17,7 @@ test('catalog file exists and has more than 1000 playable songs', () => {
 
 test('every song has complete, valid metadata', () => {
   for (const s of songs) {
-    assert.match(s.id, /^s\d{4}$/, `bad id ${s.id}`);
+    assert.match(s.id, /^s\d{4,5}$/, `bad id ${s.id}`);
     assert.ok(s.title && s.title.trim().length > 0, `missing title ${s.id}`);
     assert.ok(s.artist && s.artist.trim().length > 0, `missing artist ${s.id}`);
     assert.ok(Number.isInteger(s.year) && s.year >= 1900 && s.year <= 2030, `bad year ${s.id}: ${s.year}`);
@@ -152,4 +152,32 @@ test('known hit years are correct (data quality anchors)', () => {
 test('German catalogue has a solid share of songs', () => {
   const german = songs.filter((s) => ['deutschpop', 'deutschrap', 'schlager', 'ndw'].includes(s.genre));
   assert.ok(german.length >= 80, `only ${german.length} German songs`);
+});
+
+test('Alltime Classics is a broad, famous pool', () => {
+  const classics = songs.filter((s) => s.tags.includes('classics'));
+  assert.ok(classics.length >= 500, `only ${classics.length} classics`);
+  for (const decade of [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020]) {
+    assert.ok(
+      classics.some((s) => s.year >= decade && s.year < decade + 10),
+      `no classics in the ${decade}s`,
+    );
+  }
+  assert.ok(new Set(classics.map((s) => s.genre)).size >= 10, 'classics too one-sided');
+  assert.ok(classics.every((s) => s.art && (s.deezerId || s.itunesId)), 'classic without audio or artwork');
+  const german = classics.filter((s) => ['deutschpop', 'deutschrap', 'schlager', 'ndw'].includes(s.genre));
+  assert.ok(german.length >= 60, `only ${german.length} German classics`);
+});
+
+test('every genre has enough songs to play a full evening', () => {
+  const counts = new Map();
+  for (const s of songs) counts.set(s.genre, (counts.get(s.genre) || 0) + 1);
+  for (const genre of ALLOWED_GENRES) {
+    assert.ok((counts.get(genre) || 0) >= 25, `${genre} has only ${counts.get(genre) || 0} songs`);
+  }
+});
+
+test('German-language pool is wide enough for the Deutsch version', () => {
+  const german = songs.filter((s) => s.tags.includes('german'));
+  assert.ok(german.length >= 400, `only ${german.length} German-tagged songs`);
 });
